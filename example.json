@@ -183,7 +183,14 @@
             }
           ]
         }
-      ]
+      ],
+      "steps": [
+        "Inspect https://play.spacecorps.tech/ in Search Console. Verify the selected canonical and confirm the old GitHub Pages play URL redirects to it. If this is the preferred URL, add <link rel=\"canonical\" href=\"https://play.spacecorps.tech/\"> to its head.",
+        "Replace “SpaceCorps 2027 · Download” in the English title and its translation source with “SpaceCorps 2027 – Free space MMO for Windows, Mac and Linux”. Use “SpaceCorps 2027 – Free space MMO” for the visible H1. Change the hidden agent heading to H2.",
+        "Below Play, add “Compare space MMOs” linking to /blog/2026-12-06-space-mmo-comparison/. Put a dated season panel beside the desktop download links.",
+        "Check the raw HTML and the hydrated page for the same title, one H1, a working CTA and the preferred canonical. Request recrawl."
+      ],
+      "measure": "Compare non-brand space MMO impressions and completed download clicks by OS. Check #1 and #2 separately."
     },
     {
       "product": 0,
@@ -323,7 +330,12 @@
             }
           ]
         }
-      ]
+      ],
+      "steps": [
+        "Put a three-row chooser above the table for arcade combat, economy depth and solo play. Link the first two to the existing DarkOrbit and EVE pages.",
+        "Test a fresh account and record the time to the first fight. Add the build, date and what resets. Link directly to the installer."
+      ],
+      "measure": "Track comparison-to-download clicks and rerun the alternatives queries."
     },
     {
       "product": 0,
@@ -467,7 +479,12 @@
             }
           ]
         }
-      ]
+      ],
+      "steps": [
+        "Add anchor links for Windows, macOS and Linux under Download. Separate Steam availability from standalone clients.",
+        "Test each published installer on the listed architecture. Show one screenshot of two platforms meeting in the same sector."
+      ],
+      "measure": "Check installer clicks per OS and protect the existing Apple Silicon result."
     },
     {
       "product": 0,
@@ -604,7 +621,12 @@
             }
           ]
         }
-      ]
+      ],
+      "steps": [
+        "Record one complete clan run. Put party requirements and expected rewards above the video.",
+        "Link a solo alternative and explain safe zones in the beginner guide. Check both routes with a new player."
+      ],
+      "measure": "Track starts of the linked guides and clicks to play."
     },
     {
       "product": 0,
@@ -742,7 +764,12 @@
             }
           ]
         }
-      ]
+      ],
+      "steps": [
+        "Publish one tested formation with before-and-after combat numbers and the specific patch version.",
+        "Add links to crafting, base production and the seasonal reset rules. Confirm persistent items at the next reset."
+      ],
+      "measure": "Track organic entrances to the formation page and movement to the play page."
     },
     {
       "product": 1,
@@ -886,7 +913,14 @@
             }
           ]
         }
-      ]
+      ],
+      "steps": [
+        "Inspect https://obop.dev/apps/crm/ for indexing and the selected canonical. If excluded, address the reported cause before rewriting copy.",
+        "Change “CRM: Follow your sales leads | obop” to “Open-source CRM with quotes and invoicing | obop”. Replace the H1 “CRM” with “From sales lead to invoice in one open-source CRM”.",
+        "Show one fictional order from lead to quotation, accepted order and invoice. Link to /apps/sales/ and /apps/invoicing/ at the relevant steps. Confirm the workflow in a fresh trial before publishing.",
+        "Add “Try with sample data” linking to /app/ and “Connect an AI agent over MCP” linking to /docs/agents/mcp/. Verify both links from an anonymous session."
+      ],
+      "measure": "Track non-brand CRM impressions, clicks into the trial and completed sample workflows. Compare #26–30 after recrawl."
     },
     {
       "product": 1,
@@ -1026,7 +1060,12 @@
             }
           ]
         }
-      ]
+      ],
+      "steps": [
+        "On pricing, add a dated small-team example covering self-hosting, support, migration and unavailable apps.",
+        "Use official pricing sources to compare the same workflow with Odoo and ERPNext. Test the contact import and attach an anonymized CSV template."
+      ],
+      "measure": "Track comparison clicks to the trial and the number of completed imports."
     },
     {
       "product": 1,
@@ -1166,7 +1205,12 @@
             }
           ]
         }
-      ]
+      ],
+      "steps": [
+        "Run the documented Docker setup from an empty volume, create a sample company and restore it from backup.",
+        "Publish the tested release, persistence paths, SQLite limitations and PostgreSQL setup. Link to the German instructions from the language selector."
+      ],
+      "measure": "Track self-hosting guide entrances and successful setup feedback."
     },
     {
       "product": 1,
@@ -1305,7 +1349,13 @@
             }
           ]
         }
-      ]
+      ],
+      "steps": [
+        "Change “Connect over MCP | obop” to “Connect an AI agent to an open-source CRM over MCP | obop”. Use “Connect your CRM over MCP” as H1.",
+        "With synthetic data, show one masked lead lookup, one proposed update and a rejection. Verify rejection leaves the record unchanged. Explain which steps require the operator’s own model key.",
+        "Link the example to /docs/agents/masking/ and /docs/agents/approvals/. Link back from /apps/crm/ and the public README. Confirm the example is in the rendered HTML."
+      ],
+      "measure": "Track MCP and approval query impressions, clicks to setup and completed first calls. Compare #41–45."
     },
     {
       "product": 1,
@@ -1447,7 +1497,12 @@
             }
           ]
         }
-      ]
+      ],
+      "steps": [
+        "Use one test account to retrieve the same lead via CLI, REST and MCP. Redact credentials and show equivalent fields side by side.",
+        "Attach a minimal module manifest and show how a restricted role sees the added field."
+      ],
+      "measure": "Track example usage and movement to the reference documentation."
     },
     {
       "product": 2,
@@ -1589,7 +1644,13 @@
             }
           ]
         }
-      ]
+      ],
+      "steps": [
+        "On https://space3d.dev/ test “Space3d – Open-source Rust 3D game engine for Claude Code” as the title. Keep the agent demo and add a visible Rust engine description near the H1.",
+        "On /about/ replace “About Space3d” with “Choosing a Rust 3D game engine”. Compare Bevy, Fyrox and Space3d on supported targets, licensing, editor, testing and networking. Cite dated official documentation and state where another engine fits better.",
+        "Link the homepage to that table, /docs/testing/ and /blog/instancing-million-cubes-rust-wgpu/. Add one reproducible scene and a real shipped-game link. Test the instructions in a clean checkout."
+      ],
+      "measure": "Compare clicks to getting started and GitHub from non-brand Rust engine traffic. Protect the existing technical matches for #66 and #71."
     },
     {
       "product": 2,
@@ -1727,7 +1788,12 @@
             }
           ]
         }
-      ]
+      ],
+      "steps": [
+        "Use one example scene and a pinned engine version for every platform. Publish tested targets, build commands and device constraints.",
+        "Demonstrate the WebGL2 fallback and link the platform guide from the mobile tutorial."
+      ],
+      "measure": "Track platform guide entrances and clicks to run the example."
     },
     {
       "product": 2,
@@ -1862,7 +1928,12 @@
             }
           ]
         }
-      ]
+      ],
+      "steps": [
+        "Show a prompt, the exact scene it produced and the expected screenshot. Introduce a visible failure and demonstrate the correction.",
+        "Connect this walkthrough to the shooter example and agent docs. Check the setup from a clean environment."
+      ],
+      "measure": "Track tutorial completions and referrals to installation."
     },
     {
       "product": 2,
@@ -2000,7 +2071,12 @@
             }
           ]
         }
-      ]
+      ],
+      "steps": [
+        "Add a CI recipe with fixed inputs, a reference screenshot and a saved failure diff. Run once passing and once with a deliberate change.",
+        "Link the storybook and authoritative-server tutorials. State which tests require a GPU."
+      ],
+      "measure": "Track technical search impressions and downloads of the test fixture."
     },
     {
       "product": 2,
@@ -2138,7 +2214,12 @@
             }
           ]
         }
-      ]
+      ],
+      "steps": [
+        "Attach the smallest scene reproducing the instancing result. Include the device, backend, frame size and timing method.",
+        "Show the limits of the result. Add contextual links to the loading, material and particle tutorials."
+      ],
+      "measure": "Track rendering guide views and example downloads."
     },
     {
       "product": 3,
@@ -2280,7 +2361,14 @@
             }
           ]
         }
-      ]
+      ],
+      "steps": [
+        "Confirm the official domain, game description and public release status. Keep unsupported features and dates out of the copy.",
+        "Publish one indexable page using “Zombies by Sunday” as the H1. Add an approved genre description, original gameplay clip with captions and one working follow or wishlist link.",
+        "Link from the studio site and include the canonical page in its sitemap. Test a 200 response, check robots directives and inspect the URL in Search Console.",
+        "Run open-search-crm target \"Zombies by Sunday\" --site HOST/PATH with the confirmed destination. Then run fresh searches for #76–100. Keep prelaunch history separate."
+      ],
+      "measure": "Confirm indexing, then track qualified follows, wishlists and fresh unbranded matches."
     },
     {
       "product": 3,
@@ -2419,7 +2507,12 @@
             }
           ]
         }
-      ]
+      ],
+      "steps": [
+        "Ask testers which game led them here. Group responses by shared mechanic.",
+        "Publish a single comparison only if the overlap is supported by gameplay. State the difference that most affects the purchase decision."
+      ],
+      "measure": "Track qualified referrals and follow conversion."
     },
     {
       "product": 3,
@@ -2559,7 +2652,12 @@
             }
           ]
         }
-      ]
+      ],
+      "steps": [
+        "Select approved footage of the opening scenario and publish a short transcript.",
+        "Explain the player’s choices below the clip. Add a link to the current access status."
+      ],
+      "measure": "Track trailer engagement and movement to the follow action."
     },
     {
       "product": 3,
@@ -2699,7 +2797,12 @@
             }
           ]
         }
-      ]
+      ],
+      "steps": [
+        "Record joining a friend in a verified build. Document prerequisites, party limits and persistence where supported.",
+        "Date every claim. Remove unconfirmed capacity numbers and link the relevant release notes."
+      ],
+      "measure": "Track co-play FAQ entrances and clicks to follow."
     },
     {
       "product": 3,
@@ -2839,7 +2942,12 @@
             }
           ]
         }
-      ]
+      ],
+      "steps": [
+        "Collect tested platform requirements and current demo or beta availability from the release owner.",
+        "Show the date of the last update and link to only one active destination. Test the path from a signed-out browser."
+      ],
+      "measure": "Track completed signups and broken links."
     }
   ]
 }
