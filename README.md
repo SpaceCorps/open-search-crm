@@ -27,6 +27,53 @@ The overview counts each checked query once. A site beats a listing such as Stea
 
 A **task ID** identifies an intervention. A **query ID** identifies a search. For example, task 6 addresses queries 26–30. `evidence` lists every returned link and prior run. `fix` shows the page, proposed edits, checks and metrics.
 
+## Share an interactive review
+
+```text
+open-search-crm report --html -o portfolio.html
+open-search-crm report --html --project obop -o obop.html
+open-search-crm --data audit.json report --html -o review.html
+```
+
+Open the file in a modern browser or serve it from a static host. The file works offline and needs no scripts or extra assets. Publication is a separate step. The default `report` command still writes Markdown.
+
+Select **View evidence** for the proposed edits, checks and measurement plan. Select a prompt to inspect every run, newest first, with links in their original order. Colored segments open searches directly. The Searches tab filters the latest observations. A site or listing counts once. Prelaunch and untested prompts are unscored. Share a direct link after hosting by appending `#task-6` or `#search-26`. Project exports retain the original IDs.
+
+HTML omits the private owner, contact, due date, stage and CRM notes. Link targets omit URL query strings and fragments by default. Some sites need them to load the right page. Use `--full-urls` only with reviewed links. Review prompts, URL paths, titles, public checks, source labels and action text for private information before sharing. Text fields are rendered as written. The CLI never uploads the file.
+
+### Optional evidence
+
+Existing audits work unchanged. A research agent can supply a public `summary` and `titles` on any run, including imports. Omit titles or supply one per URL in order. Use an empty string for an unknown title. A discovery or restored task can also include `checks`. Each check requires a source page and a factual finding. The current and proposed links are optional.
+
+```json
+{
+  "kind": "discovery",
+  "product": "obop",
+  "topic": "Example review",
+  "task": "Review the example guide",
+  "priority": 2,
+  "action": "Link the example to the correct pricing section.",
+  "checks": [{
+    "page": "https://example.org/guide",
+    "finding": "Illustrative broken pricing link",
+    "current": "https://example.org/old",
+    "proposed": "https://example.org/pricing"
+  }],
+  "queries": [{
+    "q": "Where can I compare example invoicing prices?",
+    "runs": [{
+      "date": "2026-12-29",
+      "source": "Illustration",
+      "urls": ["https://example.org/guide"],
+      "titles": ["Example pricing guide"],
+      "summary": "Only the example guide appeared in this sample."
+    }]
+  }]
+}
+```
+
+This example shows the data format. Use observations from actual searches in your workspace.
+
 ## Follow through
 
 ```text

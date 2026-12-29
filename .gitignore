@@ -1,5 +1,6 @@
 /.local/
 /target/
 *.local.json
+*.html
 .env*
 *.log
