@@ -40,8 +40,18 @@ enum Cmd {
     Queries { project: Option<String> },
     /// Inspect the source links and observation history for a query.
     Evidence { id: u32 },
-    /// Generate a complete project overview and implementation plan in Markdown.
-    Report,
+    /// Write Markdown by default, or an interactive, offline HTML review.
+    Report {
+        /// Include clickable tasks, prompts and result history, excluding private CRM fields.
+        #[arg(long)]
+        html: bool,
+        /// Limit the HTML file to one project.
+        #[arg(long, requires = "html")]
+        project: Option<String>,
+        /// Retain URL parameters and fragments. Only use after reviewing URLs for secrets.
+        #[arg(long, requires = "html")]
+        full_urls: bool,
+    },
     /// Generate an agent handoff for a recheck or a new topic.
     Brief {
         #[arg(long, conflicts_with = "discover")]
@@ -213,7 +223,10 @@ fn run(cli: Cli) -> Result<()> {
                 .collect()
         }
         Cmd::Evidence { id } => report::evidence(&a, id)?,
-        Cmd::Report => report::report(&a)?,
+        Cmd::Report { html: false, .. } => report::report(&a)?,
+        Cmd::Report {
+            project, full_urls, ..
+        } => report::html::render(&a, project.as_deref(), full_urls)?,
         Cmd::Brief { task, discover } => report::brief(&a, task, discover.as_deref())?,
         Cmd::Export => serde_json::to_string_pretty(&a)?,
         Cmd::Path => path.display().to_string(),
@@ -235,6 +248,8 @@ fn run(cli: Cli) -> Result<()> {
                     date,
                     source,
                     urls,
+                    titles: vec![],
+                    summary: String::new(),
                     prelaunch: false,
                 },
             )?;

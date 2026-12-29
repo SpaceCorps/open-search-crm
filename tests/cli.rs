@@ -175,3 +175,102 @@ fn discovery_and_agent_batch() {
     ]);
     assert!(c.run(&[]).contains("15/77"));
 }
+#[test]
+fn interactive_report_scope_privacy_and_history() {
+    let c = Case::new();
+    c.run(&[
+        "update",
+        "1",
+        "--contact",
+        "secret-contact",
+        "--owner",
+        "secret-owner",
+        "--notes",
+        "secret-notes",
+        "--due",
+        "2040-04-04",
+    ]);
+    c.call(&["report", "--project", "obop"], false);
+    c.call(&["report", "--html", "--project", "unknown"], false);
+    c.put(r#"[{"id":1,"q":"new space MMORPGs to play in 2026","date":"2027-01-03","source":"<test>","urls":["https://elsewhere.test/one?token=hidden","https://play.spacecorps.tech/two#secret-frag"],"titles":["First <script>alert(1)</script>","Second & last"],"summary":"Example </blockquote><img src=x>"}]"#);
+    c.run(&["import", "batch.json"]);
+    let before = c.run(&["export"]);
+    c.run(&[
+        "report",
+        "--html",
+        "--project",
+        "spacecorps",
+        "-o",
+        "review.html",
+    ]);
+    let page = fs::read_to_string(c.0.join("review.html")).unwrap();
+    c.call(&["report", "--html", "-o", "review.html"], false);
+    assert_eq!(page, fs::read_to_string(c.0.join("review.html")).unwrap());
+    assert_eq!(before, c.run(&["export"]));
+    for private in [
+        "secret-contact",
+        "secret-owner",
+        "secret-notes",
+        "2040-04-04",
+        "?token=hidden",
+        "#secret-frag",
+        "<script",
+        "<img",
+        "id=\"task-6\"",
+        "id=\"search-26\"",
+    ] {
+        assert!(!page.contains(private), "{private}");
+    }
+    for needle in [
+        "&lt;test&gt;",
+        "Second &amp; last",
+        "Example &lt;/blockquote&gt;",
+        "id=\"task-1\"",
+        "href=\"#search-1\"",
+        "Earlier ·",
+        "Latest · 2027-01-03",
+    ] {
+        assert!(page.contains(needle), "{needle}");
+    }
+    assert!(
+        page.find("elsewhere.test/one").unwrap() < page.find("play.spacecorps.tech/two").unwrap()
+    );
+    assert_eq!(page.matches("id=\"search-").count(), 25);
+    let full = c.run(&["report", "--html", "--full-urls"]);
+    assert!(full.contains("?token=hidden"));
+    assert!(full.contains("#secret-frag"));
+    assert_eq!(full.matches("id=\"task-").count(), 20);
+    assert_eq!(full.matches("id=\"search-").count(), 100);
+    assert!(full.contains("13 of 75 scored searches"));
+    for href in full.split("href=\"#").skip(1) {
+        let id = href.split('"').next().unwrap();
+        assert_eq!(full.matches(&format!("id=\"{id}\"")).count(), 1, "{id}");
+    }
+}
+
+#[test]
+fn html_validates_public_evidence_and_unscored_projects() {
+    let c = Case::new();
+    let data = r#"{"kind":"discovery","product":"Zombies by Sunday","topic":"<unsafe>","task":"Try <script>","priority":2,"action":"Check & verify","checks":[{"page":"https://example.org/article","current":"https://example.org/old","proposed":"https://example.org/new","finding":"There was a 404 <here>"}],"queries":[{"q":"Unusual test question?"}]}"#;
+    c.put(&data.replace("https://example.org/new", "javascript:alert(1)"));
+    c.call(&["import", "batch.json"], false);
+    c.put(data);
+    c.run(&["import", "batch.json"]);
+    let page = c.run(&["report", "--html", "--project", "Zombies by Sunday"]);
+    for needle in [
+        "Unscored",
+        "25 prelaunch · 1 untested",
+        "&lt;unsafe&gt;",
+        "Try &lt;script&gt;",
+        "There was a 404 &lt;here&gt;",
+        "https://example.org/new",
+        "No results have been recorded",
+    ] {
+        assert!(page.contains(needle), "{needle}");
+    }
+    c.put(r#"[{"id":101,"q":"Unusual test question?","date":"2027-01-01","source":"test","urls":["https://example.org"],"titles":["extra","bad"]}]"#);
+    assert!(
+        c.call(&["import", "batch.json"], false)
+            .contains("one title per URL")
+    );
+}

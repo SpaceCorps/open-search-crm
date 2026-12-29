@@ -22,6 +22,8 @@ pub struct Product {
 #[serde(rename_all = "camelCase")]
 pub struct Group {
     pub product: usize,
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub checks: Vec<PageCheck>,
     pub topic: String,
     pub priority: u8,
     #[serde(default)]
@@ -54,8 +56,21 @@ pub struct Query {
     pub q: String,
     pub runs: Vec<Run>,
 }
+#[derive(Debug, Serialize, Deserialize)]
+pub struct PageCheck {
+    pub page: String,
+    pub finding: String,
+    #[serde(default, skip_serializing_if = "String::is_empty")]
+    pub current: String,
+    #[serde(default, skip_serializing_if = "String::is_empty")]
+    pub proposed: String,
+}
 #[derive(Debug, PartialEq, Serialize, Deserialize)]
 pub struct Run {
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub titles: Vec<String>,
+    #[serde(default, skip_serializing_if = "String::is_empty")]
+    pub summary: String,
     pub date: String,
     pub source: String,
     pub urls: Vec<String>,
@@ -85,6 +100,8 @@ struct Discovery {
     #[serde(default)]
     measure: String,
     queries: Vec<Proposal>,
+    #[serde(default)]
+    checks: Vec<PageCheck>,
 }
 #[derive(Deserialize)]
 struct Proposal {
@@ -235,6 +252,15 @@ impl Audit {
                     && !g.action.trim().is_empty(),
                 "Invalid task, priority or product"
             );
+            for check in &g.checks {
+                ensure!(nonempty(&check.finding), "Missing page finding");
+                check_url(&check.page)?;
+                for url in [&check.current, &check.proposed] {
+                    if !url.is_empty() {
+                        check_url(url)?;
+                    }
+                }
+            }
             if !g.page.is_empty() {
                 check_url(&g.page)?;
             }
@@ -273,6 +299,11 @@ impl Audit {
                         "Check date, source and results for query {}",
                         q.id
                     );
+                    ensure!(
+                        run.titles.is_empty() || run.titles.len() == run.urls.len(),
+                        "Provide one title per URL or omit titles for query {}",
+                        q.id
+                    );
                     for url in &run.urls {
                         check_url(url)?;
                     }
@@ -293,7 +324,14 @@ impl Audit {
             expected.is_none_or(|s| s == q.q),
             "Prompt mismatch for {id}"
         );
-        ensure!(!q.runs.contains(&run), "Duplicate run for {id}");
+        // Optional annotations do not turn a repeat import into a new observation.
+        ensure!(
+            !q.runs.iter().any(|r| r.date == run.date
+                && r.source == run.source
+                && r.urls == run.urls
+                && r.prelaunch == run.prelaunch),
+            "Duplicate run for {id}"
+        );
         q.runs.push(run);
         Ok(())
     }
@@ -330,6 +368,7 @@ impl Audit {
             self.groups.push(Group {
                 product,
                 topic: d.topic,
+                checks: d.checks,
                 priority: d.priority,
                 page: d.page,
                 task: d.task,
