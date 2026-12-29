@@ -1,8 +1,5 @@
-node_modules/
-dist/
-.local/
+/.local/
+/target/
 *.local.json
 .env*
-.vite/
 *.log
-.vp/

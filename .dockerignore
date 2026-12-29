@@ -1,7 +1,7 @@
 *
-!index.html
-!model.js
-!app.js
-!style.css
+!Cargo.toml
+!Cargo.lock
+!build.rs
 !example.json
-!offline.js
+!src/
+!src/**
