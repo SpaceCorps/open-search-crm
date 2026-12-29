@@ -1,6 +1,6 @@
 # Releases
 
-## 1.1.0 · 2026-12-29
+## 1.1.0 · 2026-12-30
 
 - Added standalone, script-free HTML reviews with project selection, evidence links, filters and full search history.
 - Added optional result titles, run summaries and page checks for agents. Existing version 1 data and Markdown reports still work.

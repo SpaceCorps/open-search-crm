@@ -178,6 +178,10 @@ fn discovery_and_agent_batch() {
 #[test]
 fn interactive_report_scope_privacy_and_history() {
     let c = Case::new();
+    assert!(
+        c.run(&["report", "--html"])
+            .contains("13 of 75 scored searches")
+    );
     c.run(&[
         "update",
         "1",
@@ -241,7 +245,8 @@ fn interactive_report_scope_privacy_and_history() {
     assert!(full.contains("#secret-frag"));
     assert_eq!(full.matches("id=\"task-").count(), 20);
     assert_eq!(full.matches("id=\"search-").count(), 100);
-    assert!(full.contains("13 of 75 scored searches"));
+    assert!(full.contains("14 of 75 scored searches"));
+    assert!(c.run(&["overview"]).contains("14/75"));
     for href in full.split("href=\"#").skip(1) {
         let id = href.split('"').next().unwrap();
         assert_eq!(full.matches(&format!("id=\"{id}\"")).count(), 1, "{id}");
