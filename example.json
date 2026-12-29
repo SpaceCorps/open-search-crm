@@ -1,0 +1,2845 @@
+{
+  "version": 1,
+  "name": "SpaceCorps portfolio",
+  "products": [
+    {
+      "name": "SpaceCorps",
+      "site": [
+        "play.spacecorps.tech",
+        "spacecorps.github.io/play",
+        "spacecorps.github.io/blog/spacecorps-2027.html",
+        "spacecorps.tech/blog/spacecorps-2027.html"
+      ],
+      "listing": [
+        "store.steampowered.com/app/2213580",
+        "steamcommunity.com/app/2213580"
+      ]
+    },
+    {
+      "name": "obop",
+      "site": [
+        "obop.dev"
+      ],
+      "listing": [
+        "github.com/SpaceCorps/obop"
+      ]
+    },
+    {
+      "name": "Space3d",
+      "site": [
+        "space3d.dev"
+      ],
+      "listing": [
+        "github.com/SpaceCorps/Space3d"
+      ]
+    },
+    {
+      "name": "Zombies by Sunday",
+      "site": [],
+      "listing": [],
+      "prelaunch": true
+    }
+  ],
+  "groups": [
+    {
+      "product": 0,
+      "topic": "New space MMOs",
+      "priority": 1,
+      "page": "https://play.spacecorps.tech/",
+      "task": "Lead with the genre on the download page",
+      "action": "Try “SpaceCorps 2027 – Free space MMO for Windows, Mac and Linux” as the title. Put a short combat clip and current season dates beside Download. Move the hidden agent heading to a separate guide, link the comparison page and check the canonical in Search Console.",
+      "queries": [
+        {
+          "id": 1,
+          "q": "new space MMORPGs to play in 2026",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/new-pc-games/",
+                "https://www.gamesradar.com/upcoming-ps5-games/",
+                "https://www.gamesradar.com/upcoming-xbox-series-x-games/",
+                "https://playtoearn.com/news/the-top-5-play-to-earn-mmorpgs-you-can-try-december-2026",
+                "https://zarhold.com/en/blog/novye-mmorpg-2027",
+                "https://playtoearn.com/tr/news/the-top-5-play-to-earn-mmorpgs-you-can-try-december-2026",
+                "https://www.mutop100.com/guides/best-indie-mmorpgs",
+                "https://mmogrounds.com/lists/new-mmo-2026",
+                "https://playtoearn.com/fr/news/the-top-5-play-to-earn-mmorpgs-you-can-try-december-2026",
+                "https://runeorigin.com/en/articles/upcoming-mmorpgs/",
+                "https://www.sandboxmmorpgs.com/settings/sci-fi",
+                "https://sandboxmmorpgs.com/",
+                "https://www.youtube.com/watch?v=BXehMc_pBHs"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "q": "free space MMO games that just launched on Steam",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/",
+                "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/",
+                "https://www.gamesradar.com/terminator-survivors-guide/",
+                "https://store.steampowered.com/app/2213580/SpaceCorps/?l=english",
+                "https://store.steampowered.com/app/5309680/Coldstar/",
+                "https://store.steampowered.com/app/5309680/",
+                "https://store.steampowered.com/news/posts/?enddate=1787688286&feed=steam_community_announcements",
+                "https://www.gamespress.com/en-US/Massive-Frontier-a-free-to-play-space-MMO-set-in-one-shared-galaxy-lau",
+                "https://www.notebookcheck.net/New-free-to-play-space-MMORPG-launches-on-Steam-featuring-intense-online-dogfights.1196586.0.html",
+                "https://store.steampowered.com/app/5309680/Coldstar/?curator_clanid=32686107&l=english",
+                "https://store.steampowered.com/app/4629900/Stellar_Odyssey/",
+                "https://store.steampowered.com/app/4629900/?l=english",
+                "https://www.reddit.com/r/spacegames/comments/1ysvlhw/massive_frontier_the_launch_trailer_for_my/",
+                "https://store.steampowered.com/app/5309680/?l=ukrainian",
+                "https://store.steampowered.com/app/5309680/?l=malay",
+                "https://www.youtube.com/watch?v=1QEVl3V8lCw",
+                "https://www.youtube.com/watch?v=C01dERLcj34"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "q": "which indie space MMOs are actively getting updates",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://spaceabyss.com/",
+                "https://www.reddit.com/r/MMORPG/comments/1yoekbe/small_but_active_mmos/",
+                "https://massivelyop.com/tag/indie-mmo/",
+                "https://www.reddit.com/r/mmo/comments/1yuebsg/i_have_spent_many_years_playing_mmos_so_nearly_a/",
+                "https://www.mutop100.com/guides/best-indie-mmorpgs",
+                "https://bartihausen.de/en/indie-mmos/",
+                "https://www.reddit.com/r/LFMMO/comments/1vlng7x/lesser_known_mmorpgs_that_are_still_in_service/",
+                "https://www.reddit.com/r/spacegames/comments/1yafu0s/starmarch_a_space_mmo_where_the_economy_actually/",
+                "https://www.mmorpg.com/columns/indie-mmo-spotlight-the-week-of-infographics-2000138186",
+                "https://www.pcgamer.com/the-best-mmos/",
+                "https://www.gamesradar.com/best-mmorpg/",
+                "https://www.pcgamer.com/games/mmo/solarpunk-mmo-loftia-is-launching-into-early-access-november-3/",
+                "https://www.youtube.com/watch?v=OUiPghwaVFw"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "q": "new sci fi MMOs with a small community to join early",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/upcoming-ps5-games/",
+                "https://www.gamesradar.com/upcoming-xbox-series-x-games/",
+                "https://www.gamesradar.com/new-pc-games/",
+                "https://www.mutop100.com/guides/best-indie-mmorpgs",
+                "https://www.reddit.com/r/MMORPG/comments/1tnv1dp/some_smaller_mmos_in_early_accessplaytesting_that/",
+                "https://comicbuzz.com/stars-reach-launches-into-early-access/",
+                "https://www.reddit.com/r/roblox/comments/1igz4vk",
+                "https://www.reddit.com/r/playtesters/comments/1ya7v9l/miss_oldschool_mmorpgs_like_star_wars_galaxies_im/",
+                "https://www.sandboxmmorpgs.com/upcoming",
+                "https://massivelyop.com/2026/03/14/mmos-youve-never-heard-of-nova-era-atom-tyr-and-atre-dominance-wars/",
+                "https://sandboxmmorpgs.com/",
+                "https://www.gamespress.com/nl/Stars-Reach-Launches-Into-Early-Access-Bringing-Ultima-Online-Veteran-",
+                "https://www.youtube.com/watch?v=P5c4wW1vdvQ",
+                "https://www.youtube.com/watch?v=Fgw44m1AdKc"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "q": "free online space games with real time ship combat",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://cosmoarena.co/",
+                "https://www.spacewowgame.com/about.html",
+                "https://holoxworld.net/juegos/holox-space-battle/?hx_lang=en",
+                "https://www.astralwar.com/",
+                "https://netquel.com/",
+                "https://www.pardus.at/index.php?section=about",
+                "https://warpscape.io/",
+                "https://interstellar-war.co.uk/",
+                "https://redlib.lorscapa.com/r/freeallegiance",
+                "https://skyfire.planets.nu/",
+                "https://store.steampowered.com/app/5007590/Abys_Orbit/",
+                "https://chromewebstore.google.com/detail/void-fleet-space-combat-g/lmhgeomacdgpjfpfgeonjokfnoejlolb",
+                "https://www.youtube.com/watch?v=k2TcsdbUBSk",
+                "https://www.youtube.com/watch?v=5C05RPiVu3Q",
+                "https://www.pcgamer.com/games/one-of-the-best-sci-fi-strategy-games-of-2004-is-free-in-gogs-summer-sale/",
+                "https://www.gamesradar.com/best-free-games-play-right-now/",
+                "https://www.gamesradar.com/best-free-steam-games/"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": 0,
+      "topic": "Game alternatives",
+      "priority": 2,
+      "page": "https://play.spacecorps.tech/blog/2026-12-06-space-mmo-comparison/",
+      "task": "Help returning players choose a game",
+      "action": "Add a one-minute decision guide above the existing comparison table. Show a real fight, time to first mission, controls and what resets. Link the DarkOrbit and EVE comparisons from the main page and date the facts.",
+      "queries": [
+        {
+          "id": 6,
+          "q": "games like DarkOrbit without playing in a browser",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://orbitlegacy.com/games-like-darkorbit",
+                "https://www.reddit.com/r/darkorbit/comments/1psvsfy",
+                "https://darkorbitpvpserver.com/en/guides/games-like-darkorbit/",
+                "https://worldofclaudecraft.com/games-like/dark-orbit",
+                "https://warpscape.io/darkorbit-alternatives/",
+                "https://www.reddit.com/r/darkorbit/comments/1usqand/10_years_away_from_darkorbit_and_now_comeback/",
+                "https://www.reddit.com/r/darkorbit/comments/1guv7ve/anyone_know_games_similar_to_darkorbit/",
+                "https://www.reddit.com/r/darkorbit/comments/1ml02qn/game_like_darkorbit/",
+                "https://en.wikipedia.org/wiki/DarkOrbit",
+                "https://www.reddit.com/r/IndieGaming/comments/1v39tis",
+                "https://www.pcgamer.com/longest-living-pc-games-80s-90s/",
+                "https://www.pcgamer.com/games/fps/web-port-wizards-produce-browser-versions-of-half-life-2-and-portal/",
+                "https://www.pcgamer.com/best-free-pc-games/",
+                "https://www.youtube.com/watch?v=v8CcQzE_L-I"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "q": "what should I play if EVE Online feels too complicated",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/games/fps/crack-squad-how-crossfires-team-of-naughty-dog-veterans-are-changing-the-rules-of-engagement-on-the-battlefield/",
+                "https://www.pcgamer.com/games/moba/2026-was-the-year-i-got-into-mobas-but-only-one-managed-to-stick/",
+                "https://forums.eveonline.com/t/newbie-to-newbie-guide/522873",
+                "https://www.pcgamer.com/eve-online-review/",
+                "https://www.reddit.com/r/Eve/comments/1ynx5e8/looking_for_a_deep_mmo_to_play_is_eve_online_for/",
+                "https://www.reddit.com/r/Eve/comments/1yk4kf9/is_this_game_for_me/",
+                "https://www.reddit.com/r/AskReddit/comments/1yq9u97/which_game_did_you_give_up_because_it_was/",
+                "https://www.pcgamer.com/the-best-mmos/",
+                "https://steamcommunity.com/app/8500/discussions/0/568162889929650197/",
+                "https://forums.eveonline.com/t/how-am-i-suppose-to-do-anything-but-sit-and-die/504408?page=2",
+                "https://wiki.eveuniversity.org/New_Player",
+                "https://gametern.com/games-like-eve-online/",
+                "https://www.youtube.com/watch?v=1QEVl3V8lCw",
+                "https://www.youtube.com/watch?v=LM2cEPQnu8w"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "q": "multiplayer alternatives to Galaxy on Fire for PC",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/",
+                "https://www.gamesradar.com/games/grand-theft-auto/games-like-gta-6/",
+                "https://www.gamesradar.com/games-like-gta-grand-theft-auto/",
+                "https://alternativeto.net/software/galaxy-on-fire/",
+                "https://gameforge.com/en-US/gmag/games-like-galaxy-on-fire/",
+                "https://gameforge.com/en-GB/games/galaxy-on-fire-alternative-browser.html",
+                "https://www.saashub.com/galaxy-on-fire-alternatives",
+                "https://www.moregameslike.com/galaxy-on-fire/windows/",
+                "https://gameforge.com/en-US/gmag/games-like-galaxy-on-fire-2/",
+                "https://alternativeto.net/software/galaxy-on-fire/?p=2",
+                "https://nodal.gg/game/galaxy-on-fire-2-full-hd-212010",
+                "https://www.reddit.com/r/galaxyonfire/comments/1oo7s8y",
+                "https://www.youtube.com/watch?v=nTKenG-8ETs",
+                "https://downhop.com/games/nova-empire"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "q": "space shooters like Star Conflict with PvE missions",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/games/fps/crack-squad-how-crossfires-team-of-naughty-dog-veterans-are-changing-the-rules-of-engagement-on-the-battlefield/",
+                "https://www.gamesradar.com/new-pc-games/",
+                "https://www.gamesradar.com/upcoming-ps5-games/",
+                "https://store.steampowered.com/app/212070/Star_Conflict",
+                "https://store.steampowered.com/app/212070/Star_Conflict/?cc=us&l=english",
+                "https://store.steampowered.com/app/212070/Star_Conflict/?l=english&wm=3049_b111",
+                "https://store.steampowered.com/app/212070/",
+                "https://en.wikipedia.org/wiki/Star_Conflict",
+                "https://store.steampowered.com/app/212070?curator_clanid=10319894",
+                "https://store.steampowered.com/app/212070/Star_Conflict/?curator_clanid=4217715",
+                "https://store.steampowered.com/app/212070/Star_Conflict/?curator_clanid=5500833&l=english",
+                "https://wiki.star-conflict.com/index.php?title=Main_Page",
+                "https://wiki.star-conflict.com/index06d7.html?title=Features",
+                "https://www.youtube.com/watch?v=mULrvtLQJV8"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "q": "old school top down space MMO with modern graphics",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.windowscentral.com/gaming/the-best-xbox-and-pc-games-we-played-in-2026-that-werent-gta-6",
+                "https://www.pcgamer.com/games/mmo/long-running-mmorpg-aion-is-shutting-down-in-north-america-next-year/",
+                "https://www.gamesradar.com/new-pc-games/",
+                "https://store.steampowered.com/app/4789820/galaksia_online/",
+                "https://store.steampowered.com/app/2940480/Dungeum/",
+                "https://store.steampowered.com/app/4789820/galaksia_online/?curator_clanid=46140855",
+                "https://www.reddit.com/r/spacesimgames/comments/1yv7bgf/frustrated_with_topdown_space_games_rant_sorry/",
+                "https://store.steampowered.com/app/352700/Subspace_Continuum/",
+                "https://www.reddit.com/r/tipofmyjoystick/comments/1oae7q4",
+                "https://everyspacegame.com/video-games/star-sonata-2/",
+                "https://mmorpg.gg/best-isometric-mmos/",
+                "https://store.steampowered.com/app/352700/?l=english",
+                "https://www.reddit.com/r/tipofmyjoystick/comments/hma344",
+                "https://www.youtube.com/watch?v=CjRggCIllmg"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": 0,
+      "topic": "Desktop platforms",
+      "priority": 2,
+      "page": "https://play.spacecorps.tech/",
+      "task": "Turn desktop compatibility into a download guide",
+      "action": "Extend the working Mac answer with install steps, Linux requirements and a cross-platform party walkthrough. Distinguish Steam availability from standalone clients. Measure download clicks by OS.",
+      "queries": [
+        {
+          "id": 11,
+          "q": "free space MMO that runs on Apple Silicon Macs",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://spacecorps.github.io/blog/spacecorps-2027.html",
+                "https://spacecorps.tech/blog/spacecorps-2027.html",
+                "https://www.reddit.com/r/macgaming/comments/1yw5u81/im_working_on_explora_a_sandbox_mmorpg_with/",
+                "https://www.gamespress.com/uk-UA/EVE-Online-Now-Available-Natively-On-Mac",
+                "https://www.macrumors.com/2021/10/13/eve-online-now-available-for-macs-apple-silicon/",
+                "https://www.macsourceports.com/game/freespace2/",
+                "https://crownfrontgame.com/game/mmorpg-for-mac",
+                "https://play.spacecorps.tech/about/",
+                "https://savedelete.com/article/best-macbook-free-games-you-can-enjoy-right-now/",
+                "https://space-game.gg/faq/",
+                "https://www.youtube.com/watch?v=I0fIN3MkcvE",
+                "https://www.tomsguide.com/best-picks/best-mac-games",
+                "https://www.pcgamer.com/the-best-mmos/",
+                "https://www.tomsguide.com/gaming/we-benchmarked-cyberpunk-2077-on-mac-heres-how-well-it-runs-on-m1-m4-macs-vs-windows"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "q": "native Linux multiplayer space shooter games",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/games/fps/crack-squad-how-crossfires-team-of-naughty-dog-veterans-are-changing-the-rules-of-engagement-on-the-battlefield/",
+                "https://www.tomshardware.com/software/linux/developer-packs-entire-bootable-linux-and-doom-into-a-4-1mb-png-image-just-rename-it-to-html-to-run-it-in-your-browser",
+                "https://dstar.sourceforge.net/",
+                "https://www.gamingonlinux.com/2019/02/space-shooter-disputed-space-arrives-on-linux-offering-up-intense-3d-action/",
+                "https://www.gamingonlinux.com/itemdb/app/28544/splitgate/",
+                "https://www.gamingonlinux.com/itemdb/app/28544/",
+                "https://en.wikipedia.org/wiki/Vendetta_Online",
+                "https://en.wikipedia.org/wiki/Shadowgrounds",
+                "https://github.com/meysamkay/dustline",
+                "https://github.com/PerAstraAdDeum/Modern-Linux-compatible-Games",
+                "https://caniplayonlinux.com/games/native/fps/",
+                "https://en.wikipedia.org/wiki/Reassembly_%28video_game%29",
+                "https://en.wikipedia.org/wiki/Tremulous",
+                "https://linuxx.info/assaultcube/",
+                "https://www.youtube.com/watch?v=_ZXJQeogqf8",
+                "https://www.youtube.com/watch?v=G75qJHY9SEA"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "q": "what space games can I play with friends on Mac and Windows together",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/games-like-subnautica/",
+                "https://www.gamesradar.com/new-pc-games/",
+                "https://www.techradar.com/gaming/7-games-to-play-with-friends-and-family-over-the-holidays-with-must-have-nintendo-switch-exclusives-minigame-packed-party-titles-and-a-hilarious-free-to-play-option",
+                "https://spaceplumbers.io/blog/space-games-pc-with-friends/",
+                "https://www.sleepingbag.app/guides/co-op-games-mac-and-windows",
+                "https://everyspacegame.com/guides/best-space-games-on-pc/",
+                "https://www.loversinadangerousspacetime.com/?fst=0&l=ri&r=1",
+                "https://playnext.party/en/resources/best-co-op-space-games/",
+                "https://canwecoop.app/guides/windows-mac-co-op-games/",
+                "https://warpscape.io/co-op-space-games-with-friends/",
+                "https://blog.pixelstarships.com/2020/12/11/cross-platform-games/",
+                "https://www.privateinternetaccess.com/blog/best-multiplayer-space-games/",
+                "https://tagking.io/multiplayer-games-on-mac-and-pc",
+                "https://www.youtube.com/watch?v=NOtLelgaK7E"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "q": "free to play space RPGs on Steam with no ads",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/",
+                "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/",
+                "https://www.pcgamer.com/epic-games-store-free-games-list/",
+                "https://store.steampowered.com/app/3229480/Relentless_Expanse/",
+                "https://store.steampowered.com/app/404410/Endless_Sky/",
+                "https://everyspacegame.com/guides/free-space-games/",
+                "https://store.steampowered.com/app/404410/Endless_Sky/?curator_clanid=31406441",
+                "https://store.steampowered.com/app/404410/Endless_Sky/?curator_clanid=43014302",
+                "https://store.steampowered.com/app/404410?curator_clanid=26632863&l=english",
+                "https://store.steampowered.com/app/404410/Endless_Sky/?curator_clanid=8782147",
+                "https://store.steampowered.com/app/2645580/",
+                "https://store.steampowered.com/app/404410/Endless_Sky/%3Fl%3Ddutch",
+                "https://store.steampowered.com/app/1210780?l=english",
+                "https://store.steampowered.com/app/3277880/Warped_Universe/",
+                "https://www.youtube.com/watch?v=oknCMoPZ-Dc"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "q": "space MMOs with a standalone client outside Steam",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.youtube.com/watch?v=kPAxQgwjDRI",
+                "https://massivelyop.com/2026/03/25/mmos-youve-never-heard-of-stardust-exile-mortumus-iverian-wars-and-triad-wars-revived/",
+                "https://www.mmofinder.com/games/dual-universe/",
+                "https://www.mmorpg.com/news/dual-universe-to-release-standalone-sandbox-client-for-solo-private-server-players-2000132328",
+                "https://everyspacegame.com/video-games/dual-universe/",
+                "https://massivelyop.com/2023/09/15/mmos-youve-never-heard-of-hawked-glassbreakers-jam-cloud-95-world-shards/",
+                "https://www.reddit.com/r/gamingsuggestions/comments/1ybok78/games_that_are_not_on_any_of_the_popular/",
+                "https://assets.fracturedmmo.com/docs/fractured_online_trial_keys_instructions.pdf#page=1",
+                "https://www.sandboxmmorpgs.com/settings/fantasy",
+                "https://www.sandboxmmorpgs.com/settings/sci-fi",
+                "https://www.reddit.com/r/spacegames/comments/1yafu0s/starmarch_a_space_mmo_where_the_economy_actually/",
+                "https://en.wikipedia.org/wiki/Dual_Universe",
+                "https://www.pcgamer.com/games/mmo/after-outliving-6-star-trek-tv-shows-star-trek-online-deserves-more-love/",
+                "https://www.pcgamer.com/games/mmo/ashes-of-creation-launch-time-release-date/",
+                "https://www.pcgamer.com/games/mmo/new-world-will-join-the-graveyard-of-defunct-mmos-when-it-goes-offline-in-2027/"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": 0,
+      "topic": "Clans and solo play",
+      "priority": 2,
+      "page": "https://play.spacecorps.tech/blog/2026-12-14-clan-dungeons/",
+      "task": "Show what a first group session looks like",
+      "action": "Link the clan walkthrough from onboarding. Show party size, prerequisites and loot with screenshots. Explain when to use a solo gate instead and link to the relevant wiki pages.",
+      "queries": [
+        {
+          "id": 16,
+          "q": "space MMO with clan dungeons and alien bosses",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/new-pc-games/",
+                "https://www.gamesradar.com/upcoming-ps5-games/",
+                "https://store.epicgames.com/p/space-expanse-3a7b4e",
+                "https://warpscape.io/",
+                "https://steamcommunity.com/app/2213580/",
+                "https://warpscape.io/what-is-warpscape/",
+                "https://apps.apple.com/us/app/star-wardens-space-mmo-rpg/id6822029219",
+                "https://play.spacecorps.tech/",
+                "https://thesectorgame.com/",
+                "https://www.gamesradar.com/best-mmorpg/",
+                "https://www.youtube.com/watch?v=sPFII3ozSHI"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 17,
+          "q": "online space games with three factions fighting for territory",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/games-like-fallout/",
+                "https://www.gamesradar.com/games/fps/crack-squad-how-crossfires-team-of-naughty-dog-veterans-are-changing-the-rules-of-engagement-on-the-battlefield/",
+                "https://www.gamesradar.com/upcoming-ps5-games/",
+                "https://www.darkorbit.com/",
+                "https://en.wikipedia.org/wiki/PlanetSide_%28video_game%29",
+                "https://www.youtube.com/watch?v=iUgxgiv94gQ",
+                "https://www.linuxlinks.com/vendettaonline/",
+                "https://www.titimag.com/mag/titi%20magazine%20january%202019%20issue.pdf#page=5",
+                "https://downhop.com/games/starfall-online",
+                "https://en.wikipedia.org/wiki/Far_Gate",
+                "https://store.steampowered.com/app/1730270/IGW__Imperium_Galakticheskaya_vojna_Klassika/",
+                "https://nodal.gg/game/abys-orbit-5007590",
+                "https://en.wikipedia.org/wiki/DarkSpace",
+                "https://store.steampowered.com/app/1730270/IGW__Imperium_Galactic_War_Classic/"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 18,
+          "q": "can I play a space MMO solo and still do dungeons",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.windowscentral.com/gaming/the-best-xbox-and-pc-games-we-played-in-2026-that-werent-gta-6",
+                "https://www.gamesradar.com/games/survival/survival-games-are-in-their-third-generation-palworld-lead-says-and-games-like-light-no-fire-could-head-a-soft-mmo-co-op-wave/",
+                "https://store.steampowered.com/app/1717290",
+                "https://massivelyop.com/2024/11/09/interview-drakantos-discusses-multiplayer-open-world-content-monetization-testing-and-more/",
+                "https://warpscape.io/",
+                "https://misfitgalaxy.com/",
+                "https://robertsspaceindustries.com/en/comm-link/engineering/12770-Chris-Roberts-On-Multiplayer-Single-Player-And-Instancing",
+                "https://warpscape.io/co-op-space-games-with-friends/",
+                "https://www.youtube.com/watch?v=CjRggCIllmg",
+                "https://www.itechguides.com/are-mmos-still-fun-if-you-play-solo-what-to-expect/",
+                "https://soulbound.game/bullet-heaven-mmo/",
+                "https://store.steampowered.com/news/posts/?enddate=1734962398&feed=steam_community_announcements",
+                "https://store.steampowered.com/news/posts/?enddate=1734962184&feed=steam_community_announcements"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 19,
+          "q": "space PvP games with safe zones for beginners",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/games/survival/survival-games-are-in-their-third-generation-palworld-lead-says-and-games-like-light-no-fire-could-head-a-soft-mmo-co-op-wave/",
+                "https://support.staratlas.com/hc/en-us/articles/47061454830099-What-are-in-game-zones",
+                "https://spaceengineers.wiki.gg/wiki/Safe_Zone",
+                "https://kronan-ms.info/how-to-get-started/",
+                "https://spaceengineers.wiki.gg/wiki/PvP_Scenarios",
+                "https://spaceengineers.wiki.gg/wiki/Safe_Zone_Type_II",
+                "https://wiki.starbasegame.com/index.php?title=FAQ",
+                "https://be.entropiauniverse.com/bulletin/buzz/2025/01/28/New-Space-Features/index.xml",
+                "https://spaceengineers.wiki.gg/wiki/Space_Standoff_Scenario",
+                "https://justabout.com/eve-online/38995/eve-online-space-breakdown-from-j-space-to-jove-space-guided-by-expert-players",
+                "https://forum.starbasegame.com/threads/griefing-and-social-engineering-policies.1520/",
+                "https://www.youtube.com/watch?v=CjRggCIllmg",
+                "https://www.pcgamer.com/games/fps/marathon-review/",
+                "https://www.pcgamer.com/the-best-mmos/"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 20,
+          "q": "cooperative spaceship games where you hunt aliens with friends",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/upcoming-ps5-games/",
+                "https://www.gamesradar.com/new-pc-games/",
+                "https://www.gamesradar.com/best-horror-games/",
+                "https://www.gematsu.com/games/from-space",
+                "https://www.youtube.com/watch?v=G5Q6JERp8P0",
+                "https://en.wikipedia.org/wiki/The_Anacrusis",
+                "https://store.steampowered.com/app/1502190/From_Space/",
+                "https://en.wikipedia.org/wiki/Wildgate",
+                "https://www.space.com/entertainment/space-games/best-space-co-op-games",
+                "https://store.steampowered.com/app/2924860/Astrumis_-%20Survive%20Together/",
+                "https://store.steampowered.com/app/1502190Steam1",
+                "https://downhop.com/games/space-farmers",
+                "https://steampeek.hu/?appid=4589250",
+                "https://store.steampowered.com/app/2924860/Astrumis_Survive_Together",
+                "https://steampeek.hu//?appid=4589250"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": 0,
+      "topic": "Progression and gear",
+      "priority": 3,
+      "page": "https://play.spacecorps.tech/wiki/formations/",
+      "task": "Explain a loadout from one season to the next",
+      "action": "Add an annotated formation example with combat tradeoffs and a link to the seasonal reset rules. Connect the gear, crafting and base guides. Verify what persists at the next wipe.",
+      "queries": [
+        {
+          "id": 21,
+          "q": "MMOs with monthly wipes and seasonal leaderboards",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/best-mmorpg/",
+                "https://www.mmorpg.com/editorials/beyond-the-wipe-the-spectrum-of-mmo-resets-2000135070",
+                "https://kova.nedara.org/",
+                "https://druidz.se/fractured-online-feature-spotlight-series-seasons/",
+                "https://finalshine.itch.io/delthara-online/devlog/1824283/update-10238-offline-hunting-leaderboards-faster-browser-gameplay",
+                "https://www.wipetracker.com/",
+                "https://www.mmodude.com/mmo-calendar/",
+                "https://steamcommunity.com/app/4873130/allnews/",
+                "https://shaiya-seasons.fawkesgames.com/null",
+                "https://eqhammer.com/",
+                "https://privateservers.com/blog/mmo-private-servers-explained",
+                "https://www.pcgamer.com/the-best-mmos/",
+                "https://www.pcgamer.com/games/mmo/discussion-time-most-big-mmos-are-seasonal-now-do-you-prefer-it-that-way-or-do-you-loathe-the-fomo-checklist/"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 22,
+          "q": "space games where you can customize combat drone formations",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/upcoming-xbox-series-x-games/",
+                "https://www.gamesradar.com/new-pc-games/",
+                "https://www.pcgamer.com/games/action/after-ace-combat-8-all-i-want-is-more-time-in-the-cockpit/",
+                "https://astroximperium.com/index.php/features/",
+                "https://www.youtube.com/watch?v=JdsNxJVbfiA",
+                "https://starwraith.com/starwraithcommand/about.htm",
+                "https://store.steampowered.com/app/5405360/Wireburst_Vector_Squadron/",
+                "https://play.spacecorps.tech/wiki/formations/",
+                "https://www.moddb.com/games/exospace-combat-engineer",
+                "https://gamequare.com/games/details/2876200",
+                "https://store.steampowered.com/app/3756720",
+                "https://store.steampowered.com/app/5007590/Abys_Orbit/",
+                "https://store.steampowered.com/app/2112360/Droneboi_Conquest/?curator_clanid=34646730&l=english",
+                "https://store.steampowered.com/app/383840/Nimbatus_The_Space_Drone_Constructor/?curator_clanid=32666899"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 23,
+          "q": "multiplayer space games with an orbital base that produces resources offline",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/games-like-subnautica/",
+                "https://store.steampowered.com/app/2213580",
+                "https://store.steampowered.com/news/posts/?enddate=1734962184&feed=steam_community_announcements",
+                "https://www.youtube.com/watch?v=-Wamm23RL20",
+                "https://store.steampowered.com/news/posts/?enddate=1734962398&feed=steam_community_announcements",
+                "https://orbital-empire.com/",
+                "https://en.wikipedia.org/wiki/Star_Sonata",
+                "https://tms.frmug.org/starborne/",
+                "https://store.steampowered.com/app/330460/?l=indonesian",
+                "https://www.reddit.com/r/BaseBuildingGames/comments/1odwvn8",
+                "https://store.steampowered.com/app/330460/?cc=au&l=english",
+                "https://en.wikipedia.org/wiki/TerraTech",
+                "https://www.pcgamer.com/games/fps/sand-raiders-of-sophie-is-like-sea-of-thieves-on-land-but-even-tougher-for-solo-players/",
+                "https://www.gamesradar.com/best-rts-games/"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 24,
+          "q": "space RPGs with ship equipment crafting and fusion",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/games-like-subnautica/",
+                "https://www.gamesradar.com/upcoming-ps5-games/",
+                "https://empyriongame.com/press-kit/",
+                "https://empyriongame.com/press/",
+                "https://store.steampowered.com/app/383120",
+                "https://store.steampowered.com/app/763320?l=indonesian",
+                "https://store.steampowered.com/app/1148480?l=english",
+                "https://gamebundleguardian.com/blog/indies-in-space-review",
+                "https://voxodyssey.com/games/star-vortex/",
+                "https://store.steampowered.com/app/1148480/?l=english",
+                "https://www.ranker.com/list/best-space-based-rpgs/jake-valentine",
+                "https://www.pcgamer.com/games/rpg/heres-a-sci-fi-action-rpg-where-your-inventory-is-a-ship-designer-and-your-skills-are-a-tech-tree/",
+                "https://www.youtube.com/watch?v=9eBCWGhRlLw"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 25,
+          "q": "online space shooter with black holes that affect missiles",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://gravwars.com/how-it-works",
+                "https://koncos.com/detail/3549",
+                "https://store.steampowered.com/app/4376520/",
+                "https://mikroh.itch.io/orbital-vanguard",
+                "https://onga.io/play/phew-space-shooter-79my",
+                "https://www.youtube.com/watch?v=MKWHeLCL-VY",
+                "https://www.reddit.com/r/playmygame/comments/1t3ghgv",
+                "https://www.indiedb.com/games/astrokill/news/astrokill-development-update-gravity-shields-and-black-holes",
+                "https://play.google.com/store/apps/details?id=ro.suifgrup.gravityforge",
+                "https://sorvexia.com/detail/3549",
+                "https://tinyps.com/en/galaxyvanguard/",
+                "https://www.reddit.com/r/WebGames/comments/1x056xi/gravity_wars_artillery_duel_in_spacetime/",
+                "https://www.gamesradar.com/games/third-person-shooter/im-still-obsessed-with-one-of-the-ps5s-best-kept-secrets-returnal-is-a-twitchy-roguelike-shooter-in-a-sci-fi-nightmare-that-wont-get-out-of-my-head/",
+                "https://www.gamesradar.com/games/action/pragmata-review/"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": 1,
+      "topic": "Lead to invoice",
+      "priority": 1,
+      "page": "https://obop.dev/apps/crm/",
+      "task": "Demonstrate the full sales workflow",
+      "action": "Test “Open-source CRM with quotes and invoicing | obop” as the page title. Show one example customer moving through a lead, quote, order and invoice with screenshots. Link each step to its app and end on a sample-data trial.",
+      "queries": [
+        {
+          "id": 26,
+          "q": "open source CRM with sales quotes and invoicing for small businesses",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://clientverse.org/",
+                "https://github.com/lsfusion-solutions/mycompany",
+                "https://opentoolteam.com/en/lsfusion-solutions/mycompany",
+                "https://defalto.com/download/",
+                "https://www.conduction.nl/apps/pipelinq/",
+                "https://github.com/django-crm/django-crm",
+                "https://ossroster.com/tools/dolibarr",
+                "https://sourceforge.net/projects/defalto-crm/files/Readme.md/download",
+                "https://billboy.apigoat.com/",
+                "https://mycompany.lsfusion.org/free-crm/",
+                "https://www.youtube.com/watch?v=xbyPsjIfylk",
+                "https://www.techradar.com/best/the-best-open-source-crm-of-year",
+                "https://www.techradar.com/reviews/keap",
+                "https://www.techradar.com/best/best-small-business-software"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 27,
+          "q": "how can I turn a sales lead into an invoice without retyping customer details",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://eazelead.com/features/invoices-quotations",
+                "https://www.atlasbizhub.com/resources/connected-business-workflow",
+                "https://www.method.me/features/estimates/",
+                "https://invoicemaster.org/features/client-management-crm",
+                "https://vikingmarketing.ai/crm-with-invoicing",
+                "https://www.acemagick.com/blog/automated-quotation-invoice-crm/",
+                "https://ramp.com/blog/accounts-payable/create-invoice-from-purchase-order",
+                "https://bill-mate.com/crm-invoicing",
+                "https://knowledge.hubspot.com/invoices/create-invoices?web=1",
+                "https://luacrm.com/blog-detail/crm-invoicing",
+                "https://knowledge.hubspot.com/invoices/create-invoices?openLinerExtension=true",
+                "https://nieugrowth.com/en/orders-quotes-invoices-without-retyping/",
+                "https://www.techradar.com/reviews/pipedrive-crm-review",
+                "https://www.techradar.com/best/best-billing-and-invoicing-software",
+                "https://www.techradar.com/reviews/workbooks-review"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 28,
+          "q": "self hosted software for managing contacts products and orders together",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.espocrm.com/download/",
+                "https://www.group-office.com/",
+                "https://amabledata.com/",
+                "https://www.sendevo.de/products/sendevo-hub",
+                "https://django.wtf/repo/KoalixSwitzerland/koalixcrm",
+                "https://www.concordcrm.com/",
+                "https://clientverse.org/",
+                "https://github.com/django-crm/django-crm",
+                "https://cdn.medevel.com/koalixcrm/",
+                "https://www.opensourcecrms.com/creme-crm",
+                "https://www.baliproject.co.id/storage/product_pdf/01KD19H5JJY2HFSM67MHMXKHW3.pdf#page=1",
+                "https://www.techradar.com/best/the-best-open-source-crm-of-year",
+                "https://www.techradar.com/reviews/freshsales-crm-review",
+                "https://www.techradar.com/reviews/keap",
+                "https://www.youtube.com/watch?v=De2f8y7Mec4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 29,
+          "q": "simple business software for a small service company moving off spreadsheets",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.freshbooks.com/small-business-software",
+                "https://ottobiz.com/small-businesses",
+                "https://www.flowlu.com/uses/free-erp-system/",
+                "https://www.reddit.com/r/CRMSoftware/comments/1x5jrmf/what_crm_are_you_using_for_your_small_business/",
+                "https://www.smartsheet.com/content/small-business-management-software",
+                "https://www.quicken.com/blog/best-accounting-software-for-small-businesses-transitioning-from-spreadsheets-2026/",
+                "https://www.business-in-a-box.com/solutions/",
+                "https://pocketappsfriya.com/small-business-software",
+                "https://bizequals.com/digital-transformation/sme-tech-guide/service-smes",
+                "https://www.hellobonsai.com/software/small-businesses",
+                "https://workdaxer.com/index.html",
+                "https://www.techradar.com/reviews/freshsales-crm-review",
+                "https://www.techradar.com/best/best-crm-for-small-business",
+                "https://www.techradar.com/news/best-microsoft-office-alternative",
+                "https://www.techradar.com/pro/software-services/honeybook-crm-review"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 30,
+          "q": "free CRM with a kanban sales pipeline and customer records",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.vtiger.com/pricing/",
+                "https://www.vtiger.com/free-pilot-edition/",
+                "https://www.espocrm.com/solutions/crm-for-sales-teams/",
+                "https://www.flowlu.com/uses/free-crm-with-kanban/",
+                "https://www.flowlu.com/features/crm/",
+                "https://www.softr.io/create/free-crm-for-sales-reps",
+                "https://www.flowlu.com/uses/free-crm-with-sales-pipeline-management/",
+                "https://vertal.dev/en/free-crm",
+                "https://client.coffee/en/",
+                "https://wordpress.org/plugins/pressio-crm/",
+                "https://www.hubspot.com/Products/CRM",
+                "https://www.youtube.com/watch?v=xbyPsjIfylk",
+                "https://www.techradar.com/best/best-free-crm-software",
+                "https://www.techradar.com/best/the-best-crm-for-startups",
+                "https://www.techradar.com/reviews/freshsales-crm-review"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": 1,
+      "topic": "Software alternatives",
+      "priority": 2,
+      "page": "https://obop.dev/pricing/",
+      "task": "Give small teams a fair migration checklist",
+      "action": "Compare current sales, hosting, support and setup costs with Odoo and ERPNext. Cite editions and dates, distinguish roadmap apps and include a small contact-import example only after testing it.",
+      "queries": [
+        {
+          "id": 31,
+          "q": "lightweight open source alternatives to Odoo for a small team",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.tasksession.com/blog/odoo-alternatives/",
+                "https://resources.rework.com/tools/erp-finance/best-odoo-alternatives",
+                "https://workdo.io/erp/open-source-erp-options-benefits-hidden-costs/",
+                "https://rankite.com/blog/odoo-alternatives",
+                "https://www.milesweb.co.uk/blog/technology-hub/odoo-alternatives/",
+                "https://www.opusite.com/blog/odoo-alternatives",
+                "https://www.spotsaas.com/blog/odoo-alternatives",
+                "https://www.legendsoftherise.com/open-source/best-open-source-erp/",
+                "https://www.fanatics.nl/blog/odoo-alternatives/",
+                "https://www.techradar.com/best/free-office-software",
+                "https://www.techradar.com/news/best-microsoft-office-alternative",
+                "https://www.youtube.com/watch?v=3mAub4l1iHM",
+                "https://www.techradar.com/best/the-best-open-source-crm-of-year"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 32,
+          "q": "what can I use instead of ERPNext if I only need sales and billing",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://bullet.so/blog/best-frappe-alternatives/",
+                "https://www.qitech.com.au/open-source-erp-crm.html",
+                "https://avunu.net/services/erp/",
+                "https://mith.tech/blog/best-tally-alternatives-india",
+                "https://workdo.io/erp/open-source-erp-options-benefits-hidden-costs/",
+                "https://www.hertiv.com/blog/best-project-based-erp-software-for-startups",
+                "https://nonari.io/blog/why-smbs-bounce-off-erpnext",
+                "https://illevante.sy/en/blog/odoo-vs-erpnext-for-small-business",
+                "https://sitsindia.co.in/open-source-erp-vs-custom-erp/",
+                "https://www.techradar.com/best/accounting-software-small-business",
+                "https://www.techradar.com/best/best-erp-software",
+                "https://www.techradar.com/best/best-billing-and-invoicing-software",
+                "https://www.youtube.com/watch?v=WGCJa4gnr_U"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 33,
+          "q": "HubSpot CRM alternatives that I can host on my own server",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://cgt.octabyte.io/alternatives/hubspot/",
+                "https://quillforms.com/self-hosted-hubspot-alternatives/",
+                "https://www.nodion.com/en/blog/2610-open-source-crm/",
+                "https://closara.io/solutions/open-source-alternative-to-hubspot.html",
+                "https://www.femaleswitch.com/directories/tpost/open-source-hubspot-alternatives",
+                "https://selfhosting.sh/replace/hubspot/",
+                "https://devtoollab.com/blog/hubspot-alternatives-for-developers",
+                "https://use-apify.com/blog/hubspot-alternatives-2026",
+                "https://www.melonslab.com/guides/hubspot-salesforce-alternatives",
+                "https://stackfeature.com/blog/hubspot-alternatives-for-small-business",
+                "https://www.techradar.com/reviews/nimble",
+                "https://www.techradar.com/pro/software-services/attio-crm-review",
+                "https://www.techradar.com/pro/how-to-self-host-n8n",
+                "https://www.youtube.com/watch?v=3zsYPaStJD0",
+                "https://www.youtube.com/watch?v=Fj2YMcri5MI"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 34,
+          "q": "open source alternatives to Zoho One for managing a business",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.techradar.com/computing/websites-apps/how-to-degoogle-in-2027-ive-tried-4-tools-to-replace-everything-from-gmail-to-google-maps",
+                "https://cgt.octabyte.io/alternatives/zoho-one/",
+                "https://quillforms.com/self-hosted-zoho-crm-alternatives/",
+                "https://techloghub.com/alternatives/zoho/open-source",
+                "https://nethunt.com/blog/best-zoho-alternatives/",
+                "https://assemblyline.org/software/product/zoho-one",
+                "https://www.ossalternatives.org/alternatives-to/zoho",
+                "https://gaugius.com/alternatives/zoho-one/",
+                "https://brinolo.com/open-source/zoho/",
+                "https://qmetrics.net/alternatives/zoho-one",
+                "https://openalternative.co/alternatives/zoho",
+                "https://opentoolshub.com/alternatives/zoho",
+                "https://www.techradar.com/best/accounting-software-small-business",
+                "https://www.techradar.com/best/the-best-open-source-crm-of-year",
+                "https://www.youtube.com/watch?v=P8accXNcwjs"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 35,
+          "q": "CRM and invoicing software without per user fees",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://encarmo.com/products/invoicing",
+                "https://lynkacrm.com/use-cases/crm-with-invoicing",
+                "https://www.tasksession.com/blog/best-crm-for-small-business-with-invoicing/",
+                "https://fluidcrm.io/blog/crm-without-per-user-pricing/",
+                "https://lynkacrm.com/use-cases/crm-with-inventory",
+                "https://www.flowlu.com/features/invoice/",
+                "https://sidekick.mu/pricing/",
+                "https://pennypuffin.com/",
+                "https://www.flowlu.com/features/crm/",
+                "https://celerp.com/saas",
+                "https://invoicestudio.cc/pricing",
+                "https://www.techradar.com/reviews/bitrix24-crm-review",
+                "https://www.techradar.com/best/accounting-software-small-business",
+                "https://www.techradar.com/pro/software-services/honeybook-crm-review"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": 1,
+      "topic": "Self-hosting",
+      "priority": 2,
+      "page": "https://obop.dev/blog/self-hosting-obop-docker-postgresql/",
+      "task": "Make the Docker guide easy to verify",
+      "action": "Show a tested quick start with a pinned release, database choice, persistence and a restore check. Link from pricing and the local demo. Include a verified German version for German-language searches.",
+      "queries": [
+        {
+          "id": 36,
+          "q": "how to run a small business CRM with Docker and Postgres",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://github.com/dbtiunov/sails-crm",
+                "https://medium.com/%40nihanasherinp.ns/how-to-set-up-a-self-hosted-crm-with-docker-a2af42d49fcc",
+                "https://www.opensourcegroups.com/open-source-crm/install-crm-docker.php",
+                "https://github.com/Bittencourt/pipelite",
+                "https://serverspace.us/about/blog/how-to-deploy-your-own-crm-on-a-vps/",
+                "https://github.com/pgnaleen/nexus-crm",
+                "https://github.com/Django-CRM/Django-CRM/blob/master/docs/self-hosting/docker-production.md",
+                "https://sysbrix.com/blog/guides-3/production-guide-deploy-twenty-crm-with-docker-compose-caddy-postgresql-on-ubuntu-740",
+                "https://django-crm.github.io/Django-CRM/docs/self-hosting/docker-production.html",
+                "https://www.youtube.com/watch?v=M86S7Ll2pXc",
+                "https://www.techradar.com/pro/how-to-pick-and-set-up-a-self-hosted-app-to-run-your-own-server",
+                "https://www.techradar.com/pro/how-to-self-host-n8n",
+                "https://www.techradar.com/pro/how-to-choose-a-crm-for-a-small-business"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 37,
+          "q": "which self hosted CRM can I try locally with SQLite",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://crm.gerber.media/",
+                "https://github.com/SuiteCRM/SuiteCRM",
+                "https://crmax.au/free/docs.html",
+                "https://crmax.au/",
+                "https://open-crm.ai/",
+                "https://ca.unraid.net/apps/meerkat-crm-0l4riwi1k8zpkm",
+                "https://localhosted.com/arkitekt-opencrm",
+                "https://clientverse.org/",
+                "https://crmax.au/free/",
+                "https://project-awesome.org/r/DjangoCRM-django-crm",
+                "https://www.techradar.com/pro/how-to-self-host-n8n",
+                "https://www.youtube.com/watch?v=De2f8y7Mec4",
+                "https://www.techradar.com/best/the-best-open-source-crm-of-year"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 38,
+          "q": "business software with a separate database for each company",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.nilebyte.com/en/blog/multi-tenant-architecture-erp",
+                "https://www.odoo.com/documentation/saas-18.4/applications/general/companies/multi_company.html",
+                "https://www.odoo.com/documentation/saas-20.1/applications/general/companies/multi_company.html",
+                "https://www.gogravity.com/multi-entity-accounting",
+                "https://2410.cz/en/solution/multi-tenant-saas",
+                "https://orbiz.team/",
+                "https://123erp.net/multi-company-en.html",
+                "https://daaga.in/product/private-database/",
+                "https://www.best-odoo-partners.com/odoo-multi-company",
+                "https://learningcenter.axium.com/public/ajera_faqs_mc.pdf#page=2",
+                "https://www.odoo.com/documentation/17.0/applications/general/multi_company.html",
+                "https://www.odoo.com/documentation/saas-17.1/applications/general/multi_company.html",
+                "https://www.gogravity.com/hubfs/Assets/eBooks/NetSuiteAlternative.pdf#page=5",
+                "https://www.techradar.com/reviews/airtable-review",
+                "https://www.techradar.com/best/the-best-crm-software",
+                "https://www.techradar.com/reviews/freshsales-crm-review"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 39,
+          "q": "open source CRM demo with sample data no installation",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://github.com/Zentrik-AI/zentrik-open-crm",
+                "https://crm.gerber.media/",
+                "https://git.mitgai.net/Zentrik-AI/zentrik-open-crm/blob/main/README.md",
+                "https://defalto.com/download/",
+                "https://github.com/varaprasad7477/AcxiomCRM",
+                "https://github.com/josepsanzcamp/SaltOS4",
+                "https://github.com/nocobase/NocoCRM",
+                "https://github.com/andrecaliba/atomic-crm-sample",
+                "https://github.com/meerkatcrm/meerkat-crm",
+                "https://github.com/marmelab/atomic-crm-demo-art-teaching/blob/main/README.md",
+                "https://www.youtube.com/watch?v=371-vm-G3P4",
+                "https://www.techradar.com/reviews/cinc-crm",
+                "https://www.techradar.com/best/the-best-open-source-crm-of-year",
+                "https://www.techradar.com/reviews/sugarcrm-review"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 40,
+          "q": "German language self hosted CRM for small businesses",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://ocrm.app/",
+                "https://www.berlicrm.de/",
+                "https://vektocrm.com/crm-for-small-business",
+                "https://crm.gerber.media/",
+                "https://github.com/lsfusion-solutions/mycompany",
+                "https://opensourcecrms.com/berlicrm",
+                "https://erdikon.com/en/",
+                "https://www.group-office.com/features/open-source-crm",
+                "https://www.combit-support.net/docs/crm/de/combit-crm-preisliste-onpremises-selfhosted.pdf#page=3",
+                "https://www.bitrix24.de/uses/crm-datenbank.php",
+                "https://www.techradar.com/pro/how-to-choose-a-crm-for-a-small-business",
+                "https://www.techradar.com/best/the-best-open-source-crm-of-year",
+                "https://www.techradar.com/reviews/zoho-crm-review",
+                "https://www.youtube.com/watch?v=y01AjP5-uJw"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": 1,
+      "topic": "AI permissions",
+      "priority": 1,
+      "page": "https://obop.dev/docs/agents/mcp/",
+      "task": "Show an MCP CRM approval in practice",
+      "action": "Use a sample sales lead. Show the scoped tool call, masked fields and approval prompt side by side, then show what happens on denial. Link from CRM, the assistant page and the GitHub README.",
+      "queries": [
+        {
+          "id": 41,
+          "q": "open source CRM with an MCP server for AI assistants",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepies-uncensored-odysseus-ai-agent-hit-by-critical-prompt-injection-flaw-rss-headlines-and-calendar-invites-can-execute-malicious-commands-with-no-stable-patch-yet",
+                "https://relaticle.com/",
+                "https://github.com/relaticle/relaticle",
+                "https://github.com/charbelkassab/relatio-crm",
+                "https://github.com/pdovhomilja/nextcrm-app",
+                "https://github.com/mrdulasolutions/NakatomiCRM",
+                "https://nextcrm.app/",
+                "https://github.com/Anton-Barinov/TropaTT",
+                "https://github.com/Attri-Inc/open-crm/blob/main/README.md",
+                "https://repolode.com/en/repo/relaticle/relaticle",
+                "https://www.youtube.com/watch?v=ujnILzOMvNU",
+                "https://www.techradar.com/pro/salesforce-and-openai-launch-chatgptforce-bringing-even-more-ai-to-the-heart-of-your-crm-and-slack",
+                "https://www.itpro.com/technology/artificial-intelligence/what-is-model-context-protocol-mcp"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 42,
+          "q": "which CRM asks for human approval before AI changes records",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://blog.hubspot.com/sales/crm-data-for-ai-agents",
+                "https://agentticcrm.com/en/seguridad/ia-aprobaciones-y-auditoria/",
+                "https://www.royalcyber.com/blogs/salesforce/claude-ai-salesforce-agentforce/",
+                "https://resources.rework.com/news/sales-tech/hubspot-breeze-revops-governance",
+                "https://blog.hubspot.com/sales/self-updating-crm",
+                "https://huscribe.com/faq",
+                "https://www.botsplash.com/crm/ai",
+                "https://exaclose.com/blog/human-in-the-loop-ai/",
+                "https://dashpup.ai/blog/ai-agents-that-ask-for-approval/",
+                "https://www.selliocrm.com/features/no-code-ai-agents",
+                "https://blog.hubspot.com/marketing/ai-agents-for-crm",
+                "https://www.itpro.com/technology/artificial-intelligence/what-happens-to-consent-when-the-keys-are-handed-to-machines",
+                "https://www.itpro.com/technology/artificial-intelligence/does-your-ai-need-a-psychologist-part-3",
+                "https://www.itpro.com/artificial-intelligence/agentic-ai/when-machines-decide-together-the-risks-of-coordinated-ai"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 43,
+          "q": "how can I hide customer personal data from a sales AI agent",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/?utm_source=openai",
+                "https://apnews.com/article/63f72f88299f32a39278ca4db9e6df96",
+                "https://www.robylon.ai/docs/privacy",
+                "https://geekchamp.com/how-can-businesses-use-ai-without-exposing-customer-or-company-data/",
+                "https://www.ai.gov.au/sites/default/files/2026-12/Understanding%20and%20using%20agentic%20AI_November%202026.pdf#page=11",
+                "https://www.pravinkumar.co/blog/how-to-keep-personal-data-out-of-an-ai-automation-prompt-2026",
+                "https://isomer-user-content.by.gov.sg/36/b21d4369-83bc-4a8c-bbd7-4875c2b07e6c/Using%20Personal%20AI%20Agents%20Safely%20and%20Securely.pdf#page=3",
+                "https://www.itechguides.com/how-to-choose-what-information-to-give-an-ai-agent-and-what-to-keep-private/",
+                "https://docs.yellow.ai/docs/nexus/settings/sensitive-data",
+                "https://www.itechguides.com/how-to-protect-customer-data-when-using-ai-sales-tools/",
+                "https://www.fundz.net/sales-intelligence-blog/letting-sales-reps-use-ai-without-exposing-pipeline-data",
+                "https://www.cws-platform.com/blog/en/ai-data-privacy-distribution-customer-data-exports/",
+                "https://apnews.com/article/449734d41d3750aad7038b761faa49c9"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 44,
+          "q": "CRM where AI assistants follow the same permissions as employees",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://blog.peppercloud.com/mcp-security-how-authentication-and-permissions-protect-crm-data/",
+                "https://crm.io/platform/roles",
+                "https://coltcrm.com/blog/mcp-crm-security-approvals/",
+                "https://www.cloudoffix.com/ai-builder",
+                "https://www.realtocrm.com/product/mcp/",
+                "https://itc-crm.com/crm/en/ai-crm-features",
+                "https://www.salesforce.com/uk/chatgptforce/?bc=OTH",
+                "https://anvilcrm.com/mcp-crm",
+                "https://www.exaclose.com/crm/crm-roles-and-permissions/",
+                "https://www.salesforce.com/welcome-to-the-agentic-enterprise/crm-ai-agents/?bc=OTH",
+                "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/partners/Consulting%20Partners/Hub/Salesforce_in_Chatpgt_Customer_FAQ.pdf?bc=OTH#page=2",
+                "https://argentocrm.com/blog/ai-crm-data-security/",
+                "https://www.techradar.com/pro/salesforce-and-openai-launch-chatgptforce-bringing-even-more-ai-to-the-heart-of-your-crm-and-slack",
+                "https://www.itpro.com/technology/artificial-intelligence/ai-agents-are-gaining-employee-level-access-how-partners-can-stop-over-privileged-automation",
+                "https://www.techradar.com/reviews/hubspot-crm-review"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 45,
+          "q": "can I create sales leads in plain English in a self hosted CRM",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.bitrix24.com/amp/uses/free-crm-system.html",
+                "https://www.horilla.com/crm/",
+                "https://customermates.com/en/for/smb",
+                "https://github.com/florinel-chis/GopherCRM",
+                "https://localhosted.com/arkitekt-opencrm",
+                "https://app.theopencrm.com/",
+                "https://www.concordcrm.com/",
+                "https://crmax.au/",
+                "https://www.pipelinersales.com/wp-content/uploads/2018/08/User-Guide-Lead-Management.pdf#page=3",
+                "https://github.com/arkitekt-ai/OpenCRM",
+                "https://www.techradar.com/pro/can-you-make-money-online-with-lead-generation",
+                "https://www.techradar.com/pro/n8n-vs-openclaw-what-are-the-differences-and-where-should-you-use-either-of-them",
+                "https://www.techradar.com/pro/how-to-choose-a-crm-for-a-small-business",
+                "https://www.youtube.com/watch?v=Cz6bEiv_Vbc"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": 1,
+      "topic": "Business integrations",
+      "priority": 3,
+      "page": "https://obop.dev/blog/one-command-three-doors-cli-rest-mcp/",
+      "task": "Give developers one reproducible integration",
+      "action": "Run a single read-only lead lookup through CLI, REST and MCP. Publish the exact outputs with synthetic data, version and permission requirements. Link to the module manifest tutorial.",
+      "queries": [
+        {
+          "id": 46,
+          "q": "business management software with a command line interface",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.commercient.ai/overview/",
+                "https://evessio.s3.amazonaws.com/customer/8c4659ee-526a-4e9c-89dc-f6f4c3c1a789/event/626d2029-35a9-4ee1-a871-8f2e82ca8720/responses/cac4e04c-6c48-4ecf-8420-b8996951849c/9f8dbfe7-profile_brochure_baramundi_Management_Suite_klein_EN.pdf#page=27",
+                "https://be.m.betasystems.com/asset/38%3Asystem-management-en#page=9",
+                "https://sentrello.com/",
+                "https://apache.googlesource.com/ofbiz-framework/",
+                "https://compiere.com/downloads/compiere-pro-datasheet.pdf#page=1",
+                "https://www.arvato-systems.com/resource/blob/24806/2d0e94418f24ff76ec237e122b4abbcb/arvatosystems-product-description-streamworks-en-data.pdf#page=9",
+                "https://www.group-office.com/features/open-source-crm",
+                "https://github.com/Manager-io/Manager/blob/main/README.md",
+                "https://ofbiz.apache.org/faqs.html",
+                "https://en.wikipedia.org/wiki/Kanboard",
+                "https://www.compiere.com/downloads/compiere-capabilities.pdf#page=3",
+                "https://www.techradar.com/best/best-patch-management-tools",
+                "https://www.techradar.com/reviews/pipedrive-crm-review",
+                "https://www.tomsguide.com/ai/claude/7-ways-claude-code-can-help-you-run-a-small-business-without-writing-a-single-line-of-code"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 47,
+          "q": "CRM with REST API and MCP tools for the same actions",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.zoho.com/crm/ai-ready-crm.html",
+                "https://kantos.ai/developers/mcp",
+                "https://chirply.io/mcp-server",
+                "https://customermates.com/en/features/integrations",
+                "https://saasvisionary.com/mcp-server/",
+                "https://ln2crm.com/blog/agentic-crm.html",
+                "https://amabledata.com/docs/developers/mcp",
+                "https://relmcrm.com/docs",
+                "https://github.com/charbelkassab/relatio-crm",
+                "https://keplercrm.com/features/mcp/",
+                "https://www.youtube.com/watch?v=XC-wTv4lL3Y",
+                "https://www.techradar.com/pro/salesforce-and-openai-launch-chatgptforce-bringing-even-more-ai-to-the-heart-of-your-crm-and-slack",
+                "https://www.techradar.com/reviews/keap-review",
+                "https://www.techradar.com/pro/salesforce-crm-review"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 48,
+          "q": "how to add custom fields to a CRM without writing a database migration",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.horilla.com/blogs/how-custom-fields-work-in-horilla-crm-runtime-fields-without-migrations/",
+                "https://help.zoho.com/portal/en/kb/crm/customize-crm-account/customizing-fields/articles/use-custom-fields",
+                "https://helpdesk.bitrix24.com/open/22067852",
+                "https://core.olyron.com/docs/custom-fields",
+                "https://infitron.net/custom-fields-in-crm/",
+                "https://devdocs.krayincrm.com/2.2/custom-attributes/custom-attribute.html",
+                "https://guide.auctuslabs.cloud/fields",
+                "https://www.techesperto.com/blogs/suitecrm-custom-fields-guide/",
+                "https://help.zoho.com/portal/en/kb/crm/faqs/data-administration/data-migration/articles/faqs-data-migration",
+                "https://upnify.com/en/help/crm/how-to-create-and-organize-custom-fields.html",
+                "https://www.techradar.com/reviews/freshworks-review",
+                "https://www.techradar.com/reviews/hubspot-crm-review",
+                "https://www.techradar.com/best/the-best-crm-for-real-estate",
+                "https://www.youtube.com/watch?v=OtnphSJmPYA"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 49,
+          "q": "open source business platform for building custom modules for clients",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://novabuilder.com/",
+                "https://www.buildsuite.io/platform.html",
+                "https://github.com/vencorehq/Vencore",
+                "https://saasframe.org/",
+                "https://commercefull.org/",
+                "https://www.espocrm.com/solutions/crm-for-developers/",
+                "https://www.openmercato.com/",
+                "https://docs.gauzy.co/",
+                "https://github.com/atrocore/atrocore",
+                "https://workdo.io/dash-saas-open-source-erp-with-multi-workspace/",
+                "https://nmaker.pw/en/",
+                "https://www.youtube.com/watch?v=uX2Ecs141hc",
+                "https://www.techradar.com/reviews/sugarcrm-review",
+                "https://www.techradar.com/pro/website-building/wix-studio-review",
+                "https://www.techradar.com/best/the-best-open-source-crm-of-year"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 50,
+          "q": "modular ERP with an app marketplace and shared customer data",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://nexa.here/erp",
+                "https://www.fynd.com/solutions/erp/compare",
+                "https://www.arades.de/en/solutions/products/modular-erp/",
+                "https://nivtrixone.nivtrix.com/",
+                "https://digitracks.net/products/unify",
+                "https://www.fynd.com/solutions/erp",
+                "https://arades.de/en/solutions/products/inter-company-integration/",
+                "https://www.fynd.com/en-gb/solutions/erp",
+                "https://modulta.com/en",
+                "https://www.intelliraerp.com/en",
+                "https://www.qera.com.tr/en/product/",
+                "https://www.techradar.com/best/best-erp-software",
+                "https://www.techradar.com/reviews/nimble",
+                "https://www.techradar.com/reviews/apptivo-crm-review"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": 2,
+      "topic": "Rust engines",
+      "priority": 1,
+      "page": "https://space3d.dev/about/",
+      "task": "Explain when to choose this Rust engine",
+      "action": "Describe the open-source Rust 3D engine in the homepage title alongside Claude Code. Add a dated Bevy and Fyrox decision table here with links to official docs, tradeoffs, license, a shipped game and a runnable scene.",
+      "queries": [
+        {
+          "id": 51,
+          "q": "best open source 3D game engines written in Rust",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks",
+                "https://www.techradar.com/gaming/the-ocarina-of-time-remake-reminded-me-how-much-i-miss-the-classic-3d-zelda-games-and-onimusha-way-of-the-swords-developers-could-be-the-perfect-candidates-for-its-return",
+                "https://github.com/FyroxEngine/Fyrox",
+                "https://github.com/FyroxEngine/Fyrox/",
+                "https://github.com/FyroxEngine/Fyrox?hl=en-US",
+                "https://crates.io/crates/fyrox/0.26.0",
+                "https://bevy.org/",
+                "https://github.com/SSSxCCC/steel",
+                "https://github.com/MeowBoy326/FyroxEngine",
+                "https://github.com/fireword/rg3d",
+                "https://github.com/ponkoengine/ponko",
+                "https://github.com/renew-engine/renew/blob/main/README.md",
+                "https://medevel.com/19-rust-game-engines/",
+                "https://www.youtube.com/watch?v=Cf3Y0fwHxBU",
+                "https://www.youtube.com/watch?v=rN19dbzLWP0"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 52,
+          "q": "what are some alternatives to Bevy for a small 3D game",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/games-like-subnautica/",
+                "https://www.hertiv.com/blog/rust-game-engines",
+                "https://www.slowrush.dev/news/engine-deliberations/",
+                "https://awesomerust.dev/game-development",
+                "https://animats.com/papers/rust3d/rust3d01.pdf#page=1",
+                "https://www.reddit.com/r/rust_gamedev/comments/v7svhg",
+                "https://rust.libhunt.com/bevy-alternatives",
+                "https://ga-forum.com/alternatives/bevy",
+                "https://ailternative.com/alternative/bevy-engine",
+                "https://generalistprogrammer.com/tutorials/rust-game-development-complete-guide-2025",
+                "https://www.libhunt.com/r/bevy",
+                "https://www.youtube.com/watch?v=Cf3Y0fwHxBU",
+                "https://www.creativebloq.com/features/best-3d-modelling-software",
+                "https://www.youtube.com/watch?v=XOHtQw3K0ak",
+                "https://www.creativebloq.com/3d/animation-software/the-best-free-animation-software-for-bringing-your-work-to-life"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 53,
+          "q": "lightweight game engine built on wgpu and ECS",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://github.com/sudokatie/tesseract",
+                "https://github.com/ChunSam/skeleton-engine",
+                "https://github.com/orkrs/redox_engine/blob/main/README.md",
+                "https://github.com/Zenyx-Engine/Zenyx",
+                "https://github.com/lars-frogner/Impact",
+                "https://docs.rs/nightshade/latest/nightshade/index.html",
+                "https://github.com/jerthz/scion",
+                "https://github.com/DavidVilela1/purplepie",
+                "https://github.com/SpaceCorps/Space3d",
+                "https://www.youtube.com/watch?v=6hvlkbebd8I",
+                "https://www.tomshardware.com/tech-industry/ascii-cyberpunk-city-prototype-runs-on-rust-webassembly-engine-and-webgl-shaders",
+                "https://www.creativebloq.com/features/how-jonathan-blows-team-made-a-thousand-puzzle-game-thats-gorgeous-and-readable"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 54,
+          "q": "royalty free Apache licensed 3D game engines",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://gamedevdb.com/best/3d-game-engines",
+                "https://trilarion.github.io/opensourcegames/frameworks/game%20engine.html",
+                "https://gamedevdb.com/best/3d-game-engines/open-source",
+                "https://gamedevdb.com/collections/free?sort=hotScore.desc",
+                "https://gamedevdb.com/best/2d-game-engines",
+                "https://gamedevdb.com/best/3d-game-engines/pay-once",
+                "https://www.tripo3d.ai/blog/open-source-game-engines-a-practical-selection-guide",
+                "https://gamedevdb.com/collections/commercial-safe-ip?commercialSafe=true",
+                "https://gamedevdb.com/best/3d-game-engines/browser-based",
+                "https://voyager.so/blog/best-open-source-3d-rendering-engines",
+                "https://www.youtube.com/watch?v=OWpREFKafOY",
+                "https://gamedevdb.com/collections/open-source?commercialSafe=true",
+                "https://www.youtube.com/watch?v=CQmjAxr7LZs",
+                "https://www.creativebloq.com/3d/video-game-design/video-tutorial-series-shows-how-to-make-a-3d-game-in-free-godot-engine",
+                "https://www.creativebloq.com/3d/animation-software/the-best-free-animation-software-for-bringing-your-work-to-life",
+                "https://www.windowscentral.com/gaming/xbox/godot-xbox-free-console-porting-tools-for-2027"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 55,
+          "q": "Rust game engines used in shipped multiplayer games",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/games/survival/survival-games-are-in-their-third-generation-palworld-lead-says-and-games-like-light-no-fire-could-head-a-soft-mmo-co-op-wave/",
+                "https://en.wikipedia.org/wiki/Rust_%28video_game%29",
+                "https://facepunch.com/games/rust",
+                "https://rust.dev/ecosystems/gaming",
+                "https://www.gamingonlinux.com/2020/06/interviewed-veloren-an-upcoming-foss-multiplayer-voxel-rpg/page%3D1/",
+                "https://cb341.dev/blog/bevy-multiplayer/",
+                "https://www.pcgamingwiki.com/wiki/Rust",
+                "https://gamedev.rs/news/038/",
+                "https://medium.com/pragmatic-programmers/game-development-with-rust-31147f7b6096",
+                "https://medium.com/rustaceans/the-state-of-rust-gaming-engines-in-2026-67db0ad533d0",
+                "https://www.hertiv.com/blog/rust-game-engines",
+                "https://www.youtube.com/watch?v=bT2SeYXpQm8",
+                "https://www.pcgamer.com/the-best-survival-games-on-pc/",
+                "https://www.gamesradar.com/games/survival/holding-the-throne-of-biggest-survival-game-on-steam-rust-unveils-massive-naval-update-with-player-made-boats-floating-cities-more-islands-and-an-ai-overhaul/"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": 2,
+      "topic": "Cross-platform builds",
+      "priority": 2,
+      "page": "https://space3d.dev/docs/platforms/",
+      "task": "Connect the platform guides",
+      "action": "Add a build matrix for the same scene on desktop, mobile and web. Show toolchain requirements, tested devices and WebGL2 limitations. Link back from the existing mobile tutorial.",
+      "queries": [
+        {
+          "id": 56,
+          "q": "build one 3D game for desktop mobile and web in Rust",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://rusthycs.com/",
+                "https://space3d.dev/",
+                "https://rustyspottedcat.dev/",
+                "https://rusthycs.com/docs/",
+                "https://space3d.dev/about/",
+                "https://mq.agical.se/",
+                "https://qiluha.itch.io/forge3d",
+                "https://github.com/SpaceCorps/Space3d",
+                "https://rusthycs.com/api/index.html",
+                "https://space3d.dev/blog/rust-game-android-ios-space3d-main-macro/",
+                "https://ambient.run/blog/platform",
+                "https://www.tomshardware.com/video-games/retro-gaming/modder-runs-counter-strike-clone-at-60-fps-on-the-original-sony-psp-openstrike-is-a-proof-of-concept-with-bot-rounds",
+                "https://www.youtube.com/watch?v=rJ2vN6iFF7w",
+                "https://www.tomshardware.com/tech-industry/ascii-cyberpunk-city-prototype-runs-on-rust-webassembly-engine-and-webgl-shaders"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 57,
+          "q": "WebGPU game engine with automatic WebGL2 fallback",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://github.com/verekia/voidcore/blob/main/README.md",
+                "https://github.com/verekia/voidcore",
+                "https://playcanvas.com/products/engine",
+                "https://github.com/playcanvas/engine/blob/main/README.md",
+                "https://melonjs.org/index.html",
+                "https://forge.netnet.capital/docs/guides/webgpu-browser-game",
+                "https://github.com/playcanvas/engine/",
+                "https://auraone.ai/aura3d/docs/webgpu-vs-webgl2",
+                "https://github.com/playcanvas/engine",
+                "https://pixelpioneer3d.com/news/building-a-webgpu-mmorpg-engine/",
+                "https://www.youtube.com/watch?v=4fj9CynHK64",
+                "https://www.techradar.com/computing/browsers/someone-got-nvidia-dlss-5-working-automatically-on-web-browser-games-and-it-looks-seriously-impressive",
+                "https://www.pcgamer.com/games/the-elder-scrolls/you-can-now-play-morrowind-entirely-in-your-browser-honestly-just-wanted-to-see-if-it-could-be-done/"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 58,
+          "q": "how do I ship a Rust game on Android and iOS",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://itch.io/profile/erenengine",
+                "https://crossbow.dodorare.com/",
+                "https://dev.brainiumstudios.com/2020/11/24/cargo-mobile.html",
+                "https://facepunch.com/rustmobile",
+                "https://github.com/BrainiumLLC/cargo-mobile/",
+                "https://github.com/BrainiumLLC/cargo-mobile",
+                "https://games-manuals.com/mobile-how-to-play-on-an-android-or-ios-phone/rust-252490",
+                "https://github.com/tauri-apps/cargo-mobile2",
+                "https://space3d.dev/blog/rust-game-android-ios-space3d-main-macro/",
+                "https://www.reddit.com/r/rust/comments/1tydhn5",
+                "https://renzora.com/docs/r1-alpha9/shipping/platforms",
+                "https://www.gamesradar.com/best-crafting-games/",
+                "https://www.gamesradar.com/hardware/retro/how-to-play-ps2-games/"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 59,
+          "q": "Rust engine for a browser based 3D shooter",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://github.com/FyroxEngine/Fyrox?hl=en-US",
+                "https://github.com/FyroxEngine/Fyrox",
+                "https://null3d.dev/",
+                "https://www.vanillapunch.com/docs/vanilla-engine/",
+                "https://neux-engine.com/",
+                "https://wardenengine.github.io/warden/",
+                "https://threerust.com/",
+                "https://space3d.dev/",
+                "https://null3d.dev/request.url",
+                "https://github.com/EndersGamesDev/EmberEngine",
+                "https://www.youtube.com/watch?v=snj5zs4oAbk",
+                "https://www.youtube.com/watch?v=rN19dbzLWP0",
+                "https://www.tomshardware.com/video-games/retro-gaming/modder-runs-counter-strike-clone-at-60-fps-on-the-original-sony-psp-openstrike-is-a-proof-of-concept-with-bot-rounds",
+                "https://www.tomshardware.com/tech-industry/ascii-cyberpunk-city-prototype-runs-on-rust-webassembly-engine-and-webgl-shaders"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 60,
+          "q": "game engine for native Linux Mac and Windows builds from one codebase",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.tomshardware.com/video-games/retro-gaming/dos95-operating-system-runs-vintage-dos-windows-and-mac-applications-natively-on-both-old-and-modern-pcs-custom-kernel-and-operating-system-comes-with-built-in-wine-and-executer-2000-needs-only-a-486dx2-and-32-mb-of-ram",
+                "https://github.com/AetherEngine/Aether",
+                "https://engine.vortexstudio.dev/",
+                "https://ezengine.net/",
+                "https://github.com/Bloom-Engine",
+                "https://jengine.hirakame.com/getting-started/installation/",
+                "https://docs.doriax.org/about/faq/",
+                "https://jaspergameengine.com/",
+                "https://github.com/LazyAlgorithm/Tallow",
+                "https://github.com/Bloom-Engine/engine",
+                "https://github.com/doriaxengine/doriax",
+                "https://www.youtube.com/watch?v=byp3rKd626M",
+                "https://www.youtube.com/watch?v=yGW1M1LbnLc",
+                "https://www.tomshardware.com/video-games/retro-gaming/donkey-kong-64-finally-gets-a-fully-native-pc-port-written-in-c-dk64-rekongpiled-brings-ultrawide-support-uncapped-framerates-and-zero-ai-code"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": 2,
+      "topic": "AI game development",
+      "priority": 2,
+      "page": "https://space3d.dev/blog/claude-code-setup-from-zero/",
+      "task": "Show the coding agent checking its work",
+      "action": "Add one example from prompt to runnable scene, a screenshot assertion and a deliberate failure. Link the shooter demo and the agent documentation from the first screen.",
+      "queries": [
+        {
+          "id": 61,
+          "q": "which game engine works well with Claude Code",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks",
+                "https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow",
+                "https://gamedevaihub.com/claude-code-game-development/",
+                "https://aigamevault.com/guides/claude-code-game-development",
+                "https://claudegamestudio.com/guides/best-game-engine-for-vibe-coding/",
+                "https://ai-game.dev/blog/claude-code-vs-cursor-vs-codex-vs-copilot-game-dev",
+                "https://rengiforge.com/blog/claude-connectors-for-game-development",
+                "https://www.strayspark.studio/blog/make-a-game-with-claude-code",
+                "https://tyrbo.ai/blog/how-to-make-a-game-with-claude-code",
+                "https://www.reddit.com/r/claude/comments/1yvji5j/this_prompt_turns_your_pc_into_a_game_studio/",
+                "https://starterloot.com/guides/claude-code-vs-codex-vs-cursor-for-game-dev/",
+                "https://www.reddit.com/r/ClaudeCode/comments/1ufh8uh/whats_the_best_game_engine_to_use_with_claude_code/",
+                "https://www.youtube.com/watch?v=NVT8JwUNDSA"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 62,
+          "q": "how can a coding agent verify what it rendered in a game",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://guide.coherent-labs.com/building-with-ai/verifying-ai-output/",
+                "https://www.itechguides.com/how-to-check-whether-a-games-assets-or-code-were-made-with-ai/",
+                "https://core.gua-project.dev/ai-coding/",
+                "https://developer.nvidia.com/blog/how-to-minimize-game-runtime-inference-costs-with-coding-agents/",
+                "https://zenn.dev/test_myname/articles/gua-ai-agent-release-gameplay?locale=en",
+                "https://suaterken.dev/lab/agent-friendly-unity",
+                "https://arpitbhayani.me/notes/ai-agents-can-build-verifiable-systems-through-matching-decompilation/",
+                "https://www.envyui.com/blog/ai-agents-game-ui",
+                "https://prodogon.com/blog/software-engineering/how-to-reverse-engineer-a-video-game-with-an-ai-agent/",
+                "https://www.datacamp.com/tutorial/reverse-engineer-anything-rea-tutorial",
+                "https://frontman.sh/blog/ai-coding-agents-blind-to-ui/",
+                "https://www.techradar.com/pro/ai-cant-mark-its-own-homework",
+                "https://www.techradar.com/pro/why-coding-agents-arent-delivering-the-promised-gains-for-engineering-yet",
+                "https://www.tomshardware.com/tech-industry/artificial-intelligence/dev-used-ai-agents-and-more-than-500-billion-tokens-to-rebuild-call-of-duty-modern-warfare-2s-source-code-83-percent-of-the-2009-shooters-functions-now-match-the-original-byte-for-byte"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 63,
+          "q": "command line tools to scaffold and run a Rust game",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://explore.market.dev/ecosystems/rust/projects/ftw",
+                "https://rust-lang.org/learn/get-started/?source=post_page-----fdb8916cc401---------------------------------------",
+                "https://abyo.net/fyrox-mcp-pro/guides/getting-started-fyrox-rust-game-engine",
+                "https://medium.com/codex/rust-a-beginner-cheat-sheet-8fd7b0ce49de",
+                "https://learn.programmingline.com/learn/rust/rust-command-reference",
+                "https://mathbong.com/en/blog/coding/rust/02-install-and-run",
+                "https://github.com/vul-os/magnetite/blob/main/docs/for-developers/quickstart.md",
+                "https://jbuehler23.github.io/jackdaw/getting-started/installation.html",
+                "https://www.reddit.com/r/rust/comments/1jmuvp0",
+                "https://www.youtube.com/watch?v=rWMQ-g2QDsI",
+                "https://www.youtube.com/watch?v=gvgBUY8iNO4",
+                "https://www.windowscentral.com/software-apps/microsofts-new-developer-tool-makes-it-easier-to-bring-apps-to-windows-11",
+                "https://www.tomshardware.com/tech-industry/ascii-cyberpunk-city-prototype-runs-on-rust-webassembly-engine-and-webgl-shaders"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 64,
+          "q": "game engines with documentation formatted for LLMs",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://docs.chaps.dev/flint/introduction.html",
+                "https://github.com/SubmitGame/awesome-ai-game-dev-tools/blob/main/README.md",
+                "https://docs.litiengine.com/tutorials/ai-game-development/",
+                "https://dev.classmethod.jp/en/articles/godot-text-based-development-with-llm/",
+                "https://huggingface.co/blog/vibegame",
+                "https://github.com/SubmitGame/awesome-ai-game-dev-tools",
+                "https://indiega.me/simengine",
+                "https://githubhelp.com/SubmitGame/awesome-ai-game-dev-tools",
+                "https://www.tomshardware.com/video-games/retro-gaming/dev-uses-claude-ai-to-write-a-functional-nes-emulator-you-can-test-it-now-playing-donkey-kong-in-your-browser",
+                "https://www.creativebloq.com/features/how-jonathan-blows-team-made-a-thousand-puzzle-game-thats-gorgeous-and-readable",
+                "https://www.creativebloq.com/news/the-new-atelico-ai-engine-gives-game-npcs-memories",
+                "https://www.youtube.com/watch?v=LZlK6rz53zw"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 65,
+          "q": "how to build a first person shooter with AI coding tools in Rust",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/games/fps/crack-squad-how-crossfires-team-of-naughty-dog-veterans-are-changing-the-rules-of-engagement-on-the-battlefield/",
+                "https://space3d.dev/blog/procedural-jungle-shooter-rust-engine-overgrowth/",
+                "https://space3d.dev/",
+                "https://funcoding.ai/en/skills/gamedev-skills/awesome-gamedev-agent-skills/fps-shooter/",
+                "https://dev.lastra.us/projects/fast-fps",
+                "https://www.youtube.com/watch?v=JxrGAGWDv6M",
+                "https://gamersheet.com/games/build-a-cartoon-fps-in-godot-with-a-team-of-claude-code-agents/",
+                "https://www.benny-wilson.com/blog/game-development/making-a-3d-rust-shooter-in-3-months/",
+                "https://docs.rs/cranium/latest/cranium/",
+                "https://github.com/glashoff/noob_tube",
+                "https://jasondockery.github.io/groundwork/game-dev.html",
+                "https://www.tomsguide.com/ai/how-to-get-started-with-vibe-coding-5-simple-tips-for-beginners",
+                "https://www.axios.com/2026/08/10/ai-cod-call-of-duty-claude-opus-prompts"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": 2,
+      "topic": "Testing and servers",
+      "priority": 2,
+      "page": "https://space3d.dev/docs/testing/",
+      "task": "Turn a passing test into a CI recipe",
+      "action": "Provide a minimal CI example with a fixed input trace, headless screenshot, saved diff and failure diagnosis. Point readers to the storybook and authoritative server examples.",
+      "queries": [
+        {
+          "id": 66,
+          "q": "how to regression test 3D games with golden screenshots",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://dev.to/juegostudiosofficial/automating-screenshot-regression-tests-for-game-ui-a-small-team-setup-263d",
+                "https://space3d.dev/docs/testing/",
+                "https://github.com/raddue/crucible/issues/85",
+                "https://deepwiki.com/google/model-viewer/6.2-testing-framework",
+                "https://www.aras-p.info/blog/2011/06/17/testing-graphics-code-4-years-later/",
+                "https://nsgo.games/ko/docs/testing/",
+                "https://bartwronski.com/2019/08/14/how-not-to-test-graphics-algorithms/",
+                "https://www.techradar.com/computing/gpu/how-we-test-graphics-cards-at-techradar",
+                "https://www.techradar.com/computing/mac-os/benchmarking-macs-3dmark-and-other-testing-tools-that-make-it-easy-to-test-your-apple-macs-performance",
+                "https://www.techradar.com/gaming/analogue-3d-review"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 67,
+          "q": "Rust game engine that runs headless tests in CI",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://github.com/renew-engine/renew/blob/main/README.md",
+                "https://github.com/renew-engine/renew",
+                "https://github.com/Fusillade-io/Fusillade",
+                "https://crates.io/crates/r_engine",
+                "https://docs.rs/ponko/latest/ponko/",
+                "https://docs.rs/r_engine/latest/r_engine/struct.Engine.html",
+                "https://apache.googlesource.com/maka/%2B/ad3dc67f5156e39a7343135e4048ce9a915361ac/third-party/nsh/website/docs/testing-and-trace.md",
+                "https://renew-engine.github.io/renew/getting-started.html",
+                "https://pavanchow.github.io/forge/",
+                "https://docs.rs/crate/r_engine_platform/latest",
+                "https://www.tomshardware.com/tech-industry/ascii-cyberpunk-city-prototype-runs-on-rust-webassembly-engine-and-webgl-shaders",
+                "https://www.pcgamer.com/games/survival-crafting/rust-developer-has-no-plans-for-linux-or-proton-support-says-games-that-support-them-are-not-serious-about-anti-cheat/",
+                "https://www.gamesradar.com/games/survival/rust-dev-shoots-down-hopes-of-playing-the-hit-survival-game-on-valves-steam-machine-there-are-no-plans-to-support-proton-or-linux/",
+                "https://www.youtube.com/watch?v=J7Trc-mqLlI",
+                "https://www.youtube.com/watch?v=ao4mTUgZ4H4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 68,
+          "q": "how to replay recorded player inputs on a fixed simulation tick",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://demiengine.de/docs/replay-and-profiler",
+                "https://bugnet.io/blog/how-to-fix-strategy-game-replay-desyncing-from-the-live-match",
+                "https://wiki.ncot.uk/Game%20Development/Structure/Replays%20from%20Recorded%20Input/",
+                "https://pkg.go.dev/m31labs.dev/gosx/game/replay",
+                "https://victrisarena.com/guide/simulator",
+                "https://www.frameperfect.dev/determinism",
+                "https://giannisakritidis.com/blog/Input-Replay-System/",
+                "https://exact.expo.dev/docs/reference/replay",
+                "https://gameportalscript.com/blog/html5-game-replay-system",
+                "https://nsgo.games/docs/replay/",
+                "https://nsgo.dev/game/docs/replay/",
+                "https://www.gamedeveloper.com/design/instant-replay-building-a-game-engine-with-reproducible-behavior",
+                "https://www.cg.tuwien.ac.at/research/publications/2015/bayer-2015-gapaot/bayer-2015-gapaot-Thesis.pdf#page=15",
+                "https://www.youtube.com/watch?v=c0yc2zLEnzk"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 69,
+          "q": "game UI storybook for testing isolated scenes",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://storybook.js.org/",
+                "https://storybook.js.org/docs/get-started/why-storybook/",
+                "https://space3d.dev/docs/storybook/",
+                "https://dev.to/foxhoundn/storybook-as-a-game-development-tool-with-demo-5203",
+                "https://storybook.js.org/tutorials/intro-to-storybook",
+                "https://blog.hashhackers.com/blog/storybook-guide/",
+                "https://storybook.js.org/docs/writing-tests/",
+                "https://storybook.js.org/docs/get-started/browse-stories",
+                "https://storybook.js.org/docs/9/get-started/why-storybook",
+                "https://storybook.js.org/tutorials/ui-testing-handbook/react/en/visual-testing",
+                "https://storybook.js.org/docs/writing-tests",
+                "https://storybook.js.org/docs/writing-tests/index",
+                "https://www.creativebloq.com/3d/video-game-design/this-painterly-indie-game-turns-a-childrens-book-into-a-playable-illustration",
+                "https://www.youtube.com/watch?v=dcuzwCHI940"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 70,
+          "q": "Rust multiplayer engine with an authoritative dedicated server",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://steamcommunity.com/app/252490/homecontent/",
+                "https://help.akliz.net/docs/rust-server-setup-guide",
+                "https://shockbyte.com/games/rust-server-hosting",
+                "https://gameye.com/engine-support",
+                "https://server.nitrado.net/en-US/offers/rust",
+                "https://www.gtxgaming.co.uk/rust-server-hosting/",
+                "https://steamcommunity.com/app/252490/?cc=us&l=koreana",
+                "https://doc.photonengine.com/bolt/current/troubleshooting/authoritative-server-faq",
+                "https://hostkey.com/apps/games/rust-server/",
+                "https://shockbyte.com/en-gb/games/rust-server-hosting",
+                "https://edgegap.com/blog/rust-multiplayer-game-backend-deep-dive",
+                "https://www.pcgamer.com/games/survival-crafting/rust-developer-has-no-plans-for-linux-or-proton-support-says-games-that-support-them-are-not-serious-about-anti-cheat/",
+                "https://www.pcgamer.com/games/survival-crafting/rust-devs-surveil-cheaters-like-theyre-playing-an-rts-game-every-gun-shot-every-message-every-dropped-item-every-kind-of-interaction-is-logged/",
+                "https://www.youtube.com/watch?v=8f4KiKVgrIA",
+                "https://www.youtube.com/watch?v=TJqCPmH5UtI"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": 2,
+      "topic": "Rendering features",
+      "priority": 3,
+      "page": "https://space3d.dev/blog/instancing-million-cubes-rust-wgpu/",
+      "task": "Connect rendering examples to reproducible tests",
+      "action": "Keep the hardware and draw-call caveats beside the benchmark. Add a small downloadable scene and link to related guides for asset loading, lighting, particles and editor tools.",
+      "queries": [
+        {
+          "id": 71,
+          "q": "how to render a million instances with GPU culling in Rust",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://space3d.dev/blog/instancing-million-cubes-rust-wgpu/",
+                "https://space3d.dev/blog/rust-gpu-instancing-spinning-cubes/",
+                "https://github.com/bevyengine/bevy/blob/main/examples/large_scenes/caldera_hotel/src/main.rs",
+                "https://space3d.dev/blog/frame-budget-in-space3d/",
+                "https://rusthycs.com/docs/guides/rendering/",
+                "https://polymonster.co.uk/blog/building-new-engine-4",
+                "https://engine.mainframe.games/docs/proposals/gpu-driven-rendering/",
+                "https://docs.rs/bevy_gradmesh/latest/bevy_gradmesh/culling/index.html",
+                "https://pooya.ai/webgpu/computecullandlod/",
+                "https://www.youtube.com/watch?v=prs1pWi3Z2w",
+                "https://www.pcgamer.com/hardware/gaussian-splatting-is-my-new-favourite-thing-so-i-hassled-an-ex-epic-artist-to-tell-me-everything-he-knows-about-the-low-cost-photo-real-rendering-technique/",
+                "https://www.tomshardware.com/tech-industry/ascii-cyberpunk-city-prototype-runs-on-rust-webassembly-engine-and-webgl-shaders"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 72,
+          "q": "open source game engine with built in HDR bloom and tone mapping",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://github.com/RodwanRamzi/MyGraphicEngineOpenGL",
+                "https://open-reality.com/",
+                "https://www.youtube.com/watch?v=lZtk6CqsGYs",
+                "https://github.com/christoskaramou/PhasmaEngine",
+                "https://github.com/asc-community/MxEngine",
+                "https://github.com/Nige-l/FastFreeEngine",
+                "https://github.com/ljgdsq/AIGameEngine",
+                "https://github.com/HexaEngine/HexaEngine",
+                "https://github.com/Soft-Sprint-Studios/Tectonic-Engine",
+                "https://karimio.github.io/grindstone/",
+                "https://www.pcgamer.com/games/mmo/eve-online-studio-fenris-follows-through-on-yearslong-promise-to-make-its-in-house-game-engine-fully-open-source/",
+                "https://www.creativebloq.com/features/how-jonathan-blows-team-made-a-thousand-puzzle-game-thats-gorgeous-and-readable"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 73,
+          "q": "how to load glTF models asynchronously in a Rust game",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://panxinmiao.github.io/myth/guide/assets-animation",
+                "https://docs.rs/bevy_asset/latest/bevy_asset/?search=AssetPlugin",
+                "https://docs.rs/bevy_asset/latest/bevy_asset/?search=AssetLoader",
+                "https://panxinmiao.github.io/myth/architecture/asset-pipeline",
+                "https://docs.rs/bevy_gltf/latest/bevy_gltf/",
+                "https://docs.rs/gltf/latest/gltf/",
+                "https://docs.rs/bevy/latest/bevy/asset/",
+                "https://docs.rs/bevy/latest/bevy/gltf/",
+                "https://docs.rs/myth-engine/latest/myth/struct.AssetServer.html",
+                "https://crates.io/crates/gltf",
+                "https://docs.rs/ponko_ffi/latest/ponko_ffi/",
+                "https://www.tomshardware.com/tech-industry/ascii-cyberpunk-city-prototype-runs-on-rust-webassembly-engine-and-webgl-shaders",
+                "https://www.pcgamer.com/games/survival-crafting/rusts-developer-is-overhauling-the-survival-sims-mission-system-so-it-can-create-in-game-quests-faster-and-more-easily-the-process-to-create-new-missions-internally-is-quite-cumbersome-and-error-prone/",
+                "https://www.youtube.com/watch?v=CbuEjLPJPnk",
+                "https://www.youtube.com/watch?v=urVd0Q0vRm0"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 74,
+          "q": "3D game engine with editable particle effects for lasers and explosions",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://superhivemarket.com/products/tracers-engine?num=8&src=new",
+                "https://www.ryuo.ai/docs/effects",
+                "https://ezengine.net/pages/docs/effects/particle-effects/particle-effects-overview.html",
+                "https://forum.babylonjs.com/t/myth-engine-a-babylon-js-game-editor-with-webgpu-havok-voxel-worlds-and-playable-games/64528",
+                "https://astralax.com/engine",
+                "https://nirox123.itch.io/particle-fx-creator",
+                "https://zlatko69.itch.io/3d-vfx-lab",
+                "https://www.leadwerks.com/learn4/docs?page=Tutorials_Editor_Particle-Emitters",
+                "https://github.com/HarukiExplorer/tsubunova",
+                "https://www.webglans.nl/TEC.Engine.Documentation/manual/vfx-particles.html",
+                "https://www.youtube.com/watch?v=O7vT0fm_QIQ",
+                "https://www.youtube.com/watch?v=RtJJVjjM_-Q",
+                "https://www.creativebloq.com/art/digital-art/how-i-blend-3d-and-3d-effects-to-create-video-game-key-art-art-using-blender-and-photoshop",
+                "https://www.tomshardware.com/video-games/nvidia-rtx-remix-update-brings-path-traced-particles"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 75,
+          "q": "Rust game engine with visual scripting and a scene editor",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://qiluha.itch.io/forge3d",
+                "https://www.urhoba.net/en/post/what-is-fyrox-engine",
+                "https://renzora.com/",
+                "https://fyrox.rs/",
+                "https://www.hertiv.com/blog/rust-game-engines",
+                "https://github.com/gh0stintheshe11/Rust-2D-Game-Engine",
+                "https://fyrox.rs/?trk=public_profile__posts-text",
+                "https://github.com/TheDevRealm-studio/Fyrox-visual-programing",
+                "https://www.renzora.com/",
+                "https://www.dreamsengine.in/",
+                "https://dreamsengine.in/",
+                "https://www.youtube.com/watch?v=-MCflMl-CyQ",
+                "https://www.youtube.com/watch?v=zUoS2afeV30",
+                "https://www.pcgamer.com/games/dayz-creator-dean-rocket-hall-has-over-2-000-hours-in-kerbal-space-program-and-played-the-original-xcom-at-mount-everest-base-camp-i-think-when-i-die-i-will-still-be-playing-that-game/",
+                "https://www.tomshardware.com/tech-industry/ascii-cyberpunk-city-prototype-runs-on-rust-webassembly-engine-and-webgl-shaders"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": 3,
+      "topic": "Launch discovery",
+      "priority": 1,
+      "page": "",
+      "task": "Publish one official game page first",
+      "action": "Confirm the domain and release status. Publish a crawlable page with a short gameplay clip, supported platforms and one real action such as following development. Link it from the studio site and add verified game and store URLs to this audit.",
+      "queries": [
+        {
+          "id": 76,
+          "q": "upcoming multiplayer zombie survival games for PC",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/new-pc-games/",
+                "https://www.windowscentral.com/gaming/xbox/our-12-most-anticipated-xbox-games-of-2027-release-dates-trailers-and-what-were-excited-for",
+                "https://www.youtube.com/watch?v=RDov7M1xG2A",
+                "https://www.reddit.com/r/sandbox/comments/1yw7wkt/exodia_open_world_zombie_survival/",
+                "https://store.steampowered.com/app/5239830/Zombie_Apocalypse_Together/",
+                "https://www.gematsu.com/2026/06/tinybuild-announces-multiplayer-open-world-zombie-survival-game-last-harbor-for-pc",
+                "https://www.gamespress.com/LIVE-AT-SEA-BRAVE-THE-SHORE-IN-TINYBUILDS-LAST-HARBOR-AN-OPEN-WORLD-ZO",
+                "https://tech.yahoo.com/gaming/articles/co-op-pve-survival-game-151514281.html",
+                "https://store.steampowered.com/app/4888720/",
+                "https://gamescape.buzz/articles/upcoming-zombie-survival-games/",
+                "https://www.fixgamingchannel.com/upcoming-zombie-games-2027/",
+                "https://store.steampowered.com/app/3267430/Last_Remains/",
+                "https://steampeek.hu/?appid=5816550",
+                "https://www.youtube.com/watch?v=Q7u2WjWJHyU"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 77,
+          "q": "new indie zombie games to watch in 2027",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/new-pc-games/",
+                "https://www.windowscentral.com/gaming/xbox/our-12-most-anticipated-xbox-games-of-2027-release-dates-trailers-and-what-were-excited-for",
+                "https://www.fixgamingchannel.com/upcoming-zombie-games-2027/",
+                "https://www.gamesradar.com/upcoming-indie-games/",
+                "https://www.indiedb.com/games/hearts-gone-black/news/hearts-gone-black-new-zombie-survival-official-gameplay-trailer",
+                "https://www.gamespress.com/en-US/Into-the-Dead-Our-Darkest-Days-Launches-March-2027-for-Console-and-PC",
+                "https://www.indiedb.com/games/hearts-gone-black/videos/hearts-gone-black-new-zombie-survival-official-gameplay-trailer",
+                "https://store.steampowered.com/app/4934640/Hearts_Gone_Black",
+                "https://www.youtube.com/watch?v=FjwOq_5gW9s",
+                "https://www.gematsu.com/2026/08/into-the-dead-our-darkest-days-launches-in-march-2027-for-ps5-xbox-series-switch-2-and-pc",
+                "https://ollinewsroom.com/2026/12/12/zombie-games-are-so-back/",
+                "https://store.steampowered.com/app/4934640/Hearts_Gone_Black/",
+                "https://tech.yahoo.com/gaming/articles/upcoming-indie-games-2023-beyond-112909466.html",
+                "https://www.youtube.com/watch?v=mT8xUKklHRc"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 78,
+          "q": "which zombie survival games are taking playtest signups",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/new-pc-games/",
+                "https://playtestboard.com/playtests/2585120-nakwon-last-paradise-playtest/",
+                "https://playtestboard.com/playtests/4867930-dead-stadium-the-extinction-protocol-playtest/",
+                "https://news.xbox.com/en-us/2026/08/26/state-of-decay-3-closed-beta-playtests/?noamp=mobile",
+                "https://www.youtube.com/watch?v=CrQpmK_7Fh8",
+                "https://steamcommunity.com/app/1534980",
+                "https://www.ardem-game.com/beitrag.php?slug=release-playtest-zombies-und-gameplay-die-wichtigsten-fragen-der-community",
+                "https://www.gamespress.com/The-Apocalypse-Is-Open-for-Business-as-Zombuds-Public-Playtest-Starts-",
+                "https://steamplaytests.com/playtest/3701310/swanfield-survival",
+                "https://playtestatlas.eu/en/hry/nakwon-last-paradise-2582960.html",
+                "https://www.gamespress.com/en-US/Zombie-Survival-Sim-God-Save-Birmingham-Open-Beta-Test-Begins-Next-Wee",
+                "https://steamplaytests.com/playtest/3599130/zombie-scars-ashen-dawn",
+                "https://disboard.org/servers/tag/playtest?fl=en&nsfw=0&sort=-id",
+                "https://steamplaytests.com/",
+                "https://www.pcgamer.com/games/action/blight-survival-guide/"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 79,
+          "q": "upcoming zombie games with gameplay trailers",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/upcoming-ps5-games/",
+                "https://www.gamesradar.com/new-pc-games/",
+                "https://www.gamesradar.com/terminator-survivors-guide/",
+                "https://www.youtube.com/watch?v=mA6oZ8FlLeg",
+                "https://www.moddb.com/games/hearts-gone-black/news/hearts-gone-black-new-zombie-survival-official-gameplay-trailer",
+                "https://www.indiedb.com/games/hearts-gone-black/news/hearts-gone-black-new-zombie-survival-official-gameplay-trailer",
+                "https://www.youtube.com/watch?v=RWqN1VvAR5Y",
+                "https://www.gamecurator.ai/trailers",
+                "https://gamersforever.cl/trailers/",
+                "https://feed.khalifa.ai/trailers?shelf=games&v=RDov7M1xG2A",
+                "https://ir.netease.com/node/15706/pdf#page=1",
+                "https://www.reddit.com/r/gamedevscreens/comments/1y9bt4z/were_building_a_game_where_you_are_the_zombie_and/",
+                "https://www.reddit.com/r/SoloDevelopment/comments/1wlhb20",
+                "https://en.wikipedia.org/wiki/Resident_Evil_Veronica",
+                "https://feed.khalifa.ai/trailers?shelf=games&v=btQNDHUZKBY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 80,
+          "q": "new zombie survival games to wishlist on Steam",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.t3.com/tech/gaming/3-ps5-and-ps5-pro-games-we-cant-wait-to-play-in-2027",
+                "https://www.gamesradar.com/new-pc-games/",
+                "https://www.pcgamer.com/games/pc-gamer-fps-expert-morgan-parks-top-10-games-of-the-year/",
+                "https://www.indiedb.com/games/hearts-gone-black/news/hearts-gone-black-new-zombie-survival-official-gameplay-trailer",
+                "https://www.fixgamingchannel.com/upcoming-zombie-games-2027/",
+                "https://www.reddit.com/r/IndieGameWishlist/comments/1yrclst/lets_get_every_indie_game_in_this_thread_some_new/",
+                "https://www.reddit.com/r/zombies/comments/1yq8keh/i_made_a_zombie_survival_game_if_zombies_are/",
+                "https://survivorslikegames.com/upcoming/",
+                "https://www.reddit.com/r/gameDevMarketing/comments/1yrfe3k/lets_get_every_indie_game_in_this_thread_some_new/",
+                "https://www.reddit.com/r/incremental_games/comments/1yrykvu/were_an_artist_and_a_developer_making_wipe_them/",
+                "https://www.reddit.com/r/SoloDev/comments/1ycwq1l/no_team_no_office_no_coworkers_to_all_the_solo/",
+                "https://ollinewsroom.com/2026/12/12/zombie-games-are-so-back/",
+                "https://www.youtube.com/watch?v=CrQpmK_7Fh8",
+                "https://www.youtube.com/watch?v=DygsJT-DSI0"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": 3,
+      "topic": "Related games",
+      "priority": 3,
+      "page": "",
+      "task": "Test audience fit before writing comparisons",
+      "action": "Ask playtesters which games brought them here and why. Use the strongest verified overlap for a short gameplay comparison, including the differences. Avoid unsupported genre or platform claims.",
+      "queries": [
+        {
+          "id": 81,
+          "q": "games like DayZ set in a big city",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/games/grand-theft-auto/games-like-gta-6/",
+                "https://www.gamesradar.com/new-pc-games/",
+                "https://www.gamesradar.com/games-like-gta-grand-theft-auto/",
+                "https://culturedvultures.com/games-like-dayz/",
+                "https://culturedvultures.com/GAMES-LIKE-DAYZ/",
+                "https://www.g2a.com/news/features/games-like-dayz/",
+                "https://www.game.guide/best-games-like-dayz",
+                "https://gameboost.com/blog/games-like-dayz",
+                "https://diamondlobby.com/similar/games-like-dayz/",
+                "https://server.nitrado.net/en-GB/news/games-like-dayz",
+                "https://server.nitrado.net/en-US/news/games-like-dayz/",
+                "https://www.zompedia.com/best-25-games-like-dayz",
+                "https://www.youtube.com/watch?v=noSLem3jfX4",
+                "https://www.youtube.com/watch?v=N-OtCgyAeSI"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 82,
+          "q": "multiplayer alternatives to Project Zomboid in first person",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/games-like-subnautica/",
+                "https://server.nitrado.net/en-US/news/games-like-project-zomboid",
+                "https://www.itechguides.com/best-games-like-project-zomboid-for-players-who-want-more-survival-sandbox-games/",
+                "https://www.allkeyshop.com/blog/multiplayer-survival-games-like-project-zomboid-g-2023/",
+                "https://www.youtube.com/watch?v=6IiFDkxwnrM",
+                "https://superduperbundle.com/blog/games-like/games-like-project-zomboid/",
+                "https://www.reddit.com/r/SurvivalGaming/comments/1x3maom/looking_for_a_postapocalyptic_survival_game_like/",
+                "https://www.youtube.com/watch?v=O7lGz-jbxw8",
+                "https://www.reddit.com/r/projectzomboid/comments/1v0ky0k/a_game_like_project_zomboid_but_without_zombies/",
+                "https://en.wikipedia.org/wiki/Project_Zomboid",
+                "https://www.reddit.com/r/projectzomboid/comments/1ssazuy",
+                "https://www.reddit.com/r/gamingsuggestions/comments/1t6awbx",
+                "https://www.gamesradar.com/games-to-play-after-dying-light-the-beast/",
+                "https://www.pcgamer.com/games/survival-crafting/the-creators-of-zombie-survival-hit-vein-say-its-launch-was-much-larger-than-expected-and-there-will-be-a-bit-of-a-transition-period-as-it-looks-toward-future-updates/"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 83,
+          "q": "what to play after 7 Days to Die with a group of friends",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/best-horror-games/",
+                "https://www.gamesradar.com/games/grand-theft-auto/games-like-gta-6/",
+                "https://www.techradar.com/gaming/7-games-to-play-with-friends-and-family-over-the-holidays-with-must-have-nintendo-switch-exclusives-minigame-packed-party-titles-and-a-hilarious-free-to-play-option",
+                "https://server.nitrado.net/en-US/news/games-like-7-days-to-die/",
+                "https://strandedgames.com/page/co-op-survival-games",
+                "https://www.g2a.com/news/features/best-co-op-survival-games-to-play-with-friends/",
+                "https://www.reddit.com/r/GirlGamers/comments/1wr52cl/games_to_play_with_two_guy_friends_who_are_bored/",
+                "https://lanplays.com/blog/best-coop-survival-games",
+                "https://www.reddit.com/r/SurvivalGaming/comments/1mhxkqp",
+                "https://www.reddit.com/r/gamesuggestions/comments/1ytv4gg/game_7dtd_questing/",
+                "https://www.reddit.com/r/ShouldIbuythisgame/comments/1cde21j",
+                "https://www.itechguides.com/best-co-op-zombie-games-to-play-instead-of-no-more-room-in-hell-2/",
+                "https://gameslike.co/blog/survival-games-like-rust-valheim-for-small-groups",
+                "https://www.youtube.com/watch?v=fszDabj93do"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 84,
+          "q": "games like Left 4 Dead with open world survival",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/games-like-fallout/",
+                "https://www.gamesradar.com/games/grand-theft-auto/games-like-gta-6/",
+                "https://www.gamesradar.com/games-like-gta-grand-theft-auto/",
+                "https://www.g2a.com/news/features/games-like-left-4-dead/",
+                "https://chatforce.com/blog/games-like-left-4-dead",
+                "https://www.itechguides.com/best-games-like-left-4-dead-with-constant-survival-challenges/",
+                "https://www.gamingscan.com/best-games-like-left-4-dead/",
+                "https://www.gamersdecide.com/pc-game-news/top-11-games-left-4-dead",
+                "https://diamondlobby.com/similar/games-like-left-4-dead/",
+                "https://www.itechguides.com/best-co-op-zombie-games-to-play-instead-of-no-more-room-in-hell-2/",
+                "https://www.critic.co.nz/files/Critic-2015-5.pdf#page=38",
+                "https://www.reddit.com/r/videogames/comments/1jnbrv3",
+                "https://www.youtube.com/watch?v=Gt-5cql5gpo"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 85,
+          "q": "zombie survival games for fans of The Walking Dead",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/best-horror-games/",
+                "https://www.gamesradar.com/games-like-fallout/",
+                "https://www.gamesradar.com/best-resident-evil-games/",
+                "https://www.peepstune.com/best-zombie-survival-games-for-fans-of-the-walking-dead/",
+                "https://www.reddit.com/r/GenZpk/comments/1wnjp8f",
+                "https://www.reddit.com/r/ShouldIbuythisgame/comments/10eu4j1/zombie_similar_to_the_tv_show_the_walking_dead/",
+                "https://undeadwalking.com/video-games-have-play-you-enjoy-the-walking-dead",
+                "https://vandal.elespanol.com/noticia/1350770959/si-te-gusta-the-walking-dead-estos-son-los-mejores-videojuegos-de-terror-y-zombis/",
+                "https://www.eneba.com/hub/games/games-like-the-walking-dead/",
+                "https://www.reddit.com/r/thewalkingdead/comments/zm1d7t",
+                "https://www.reddit.com/r/zombies/comments/16qojcb",
+                "https://www.mobilemarketingreads.com/games-like-the-walking-dead/",
+                "https://www.youtube.com/watch?v=RwrHHl1q-ow",
+                "https://www.youtube.com/watch?v=4VYIT6wI6t8"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": 3,
+      "topic": "Outbreak setting",
+      "priority": 2,
+      "page": "",
+      "task": "Show the premise in the opening minute",
+      "action": "Once public footage exists, caption a short opening sequence and add a text summary to the game page. Describe only what the player can actually do. Keep release and beta information on the same page.",
+      "queries": [
+        {
+          "id": 86,
+          "q": "zombie games where you see the outbreak start",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/games-like-fallout/",
+                "https://www.gamesradar.com/best-horror-games/",
+                "https://www.gamesradar.com/best-resident-evil-games/",
+                "https://www.reddit.com/r/videogames/comments/17oridz",
+                "https://www.reddit.com/r/gaming/comments/1sq2nm3/pc_zombie_outbreak_day_games/",
+                "https://www.youtube.com/watch?v=71frNREzQbo",
+                "https://www.neogaf.com/threads/list-of-games-that-let-you-play-through-the-early-stages-of-a-zombie-outbreak.1031563/",
+                "https://www.reddit.com/r/GamesThatFeelLike/comments/1xgp3br/zombie_games_just_as_the_outbreak_starts/",
+                "https://www.reddit.com/r/gamingsuggestions/comments/1wrhb8q",
+                "https://www.reddit.com/r/zombies/comments/1osy1s6",
+                "https://www.reddit.com/r/gamingsuggestions/comments/1h7ibdc/looking_for_a_game_that_captures_a_hectic/",
+                "https://www.reddit.com/r/zombies/comments/v7bccx",
+                "https://www.reddit.com/r/AndroidGaming/comments/170by8k",
+                "https://www.reddit.com/r/gamingsuggestions/comments/xnp3ye"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 87,
+          "q": "how to find upcoming zombie games with a free beta",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.windowscentral.com/gaming/xbox/our-12-most-anticipated-xbox-games-of-2027-release-dates-trailers-and-what-were-excited-for",
+                "https://www.gamesradar.com/new-pc-games/",
+                "https://www.gamesradar.com/best-horror-games/",
+                "https://www.ryukhinteractive.com/games/deserted-zombie-survival/",
+                "https://www.damn-zombies.com/",
+                "https://www.reddit.com/r/IndieGaming/comments/1yu6mg9/damn_zombies_the_corporate_undead_a_free_coop/",
+                "https://vgkami.com/where-to-find-upcoming-indie-horror-games-before-the-big-showcases/",
+                "https://www.itechguides.com/6-reliable-ways-to-find-upcoming-indie-horror-games-beyond-showcases/",
+                "https://www.reddit.com/r/indiegames/comments/1yu6mrw/damn_zombies_the_corporate_undead_free_coop/",
+                "https://www.itechguides.com/how-to-find-and-play-free-game-demos-on-steam/",
+                "https://launchrivals.com/games/tag/zombies",
+                "https://comfycasuals.gg/playtests",
+                "https://getplaytests.dev/guides/find-steam-playtests",
+                "https://gamescape.buzz/articles/upcoming-zombie-survival-games/"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 88,
+          "q": "survival horror games about the first day of a zombie virus",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/best-resident-evil-games/",
+                "https://www.gamesradar.com/best-horror-games/",
+                "https://www.gamesradar.com/games-like-subnautica/",
+                "https://www.youtube.com/watch?v=p_7MSoR2e5A",
+                "https://en.wikipedia.org/wiki/Undying_%28video_game%29",
+                "https://en.wikipedia.org/wiki/Survival_Crisis_Z",
+                "https://www.reddit.com/r/gaming/comments/1sq2nm3/pc_zombie_outbreak_day_games/",
+                "https://en.wikipedia.org/wiki/No_More_Room_in_Hell",
+                "https://en.wikipedia.org/wiki/Unturned",
+                "https://en.wikipedia.org/wiki/7_Days_to_Die",
+                "https://www.reddit.com/r/AskGames/comments/vyykve",
+                "https://en.wikipedia.org/wiki/Dead_Island",
+                "https://www.dualshockers.com/best-zombie-games-ranked-how-dangerous-the-zombies-are/",
+                "https://www.gamersdecide.com/articles/zombie-survival-games-pc"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 89,
+          "q": "urban zombie survival games for PC",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/games-like-fallout/",
+                "https://www.gamesradar.com/games-like-subnautica/",
+                "https://www.gamesradar.com/best-resident-evil-games/",
+                "https://www.gamesradar.com/best-zombie-games/",
+                "https://en.wikipedia.org/wiki/Dying_Light_%28series%29",
+                "https://www.zompedia.com/best-25-open-world-zombie-games",
+                "https://www.reddit.com/r/gamingsuggestions/comments/1wmx7d0/zombiesurvivor_horror_games_set_in_urban_areas/",
+                "https://superduperbundle.com/blog/best-games/best-open-world-zombie-game/",
+                "https://downhop.com/games/subway-outbreak",
+                "https://gamescape.buzz/articles/best-open-world-zombie-games/",
+                "https://www.reddit.com/r/SurvivalGaming/comments/1sk63zc",
+                "https://downhop.com/games/zic-zombies-in-city",
+                "https://www.peepstune.com/best-city-based-zombie-survival-games-for-fans-of-indonesian-outbreak-thrillers/",
+                "https://www.youtube.com/watch?v=TJMVbZ3ep8M"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 90,
+          "q": "zombie survival games where your choices matter",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/upcoming-xbox-series-x-games/",
+                "https://www.gamesradar.com/best-resident-evil-games/",
+                "https://www.gamesradar.com/games-like-fallout/",
+                "https://store.steampowered.com/app/543980/Zombie_Exodus_Safe_Haven/",
+                "https://store.steampowered.com/app/3441130/Day_Zero",
+                "https://store.steampowered.com/app/3441130/Day_Zero/?l=english",
+                "https://store.steampowered.com/app/2239710/Into_the_Dead_Our_Darkest_Days?l=english",
+                "https://store.steampowered.com/app/543980/Zombie_Exodus_Safe_Haven/?curator_clanid=36992567&l=english",
+                "https://store.steampowered.com/app/543980/Zombie_Exodus_Safe_Haven/?VrgTzx8KIiqF0Qy=AH776cBB5AzYk4v&l=french",
+                "https://www.youtube.com/watch?v=9Jem_zFE_LM",
+                "https://downhop.com/games/day-zero--1",
+                "https://www.50gameslike.com/games-like/deadlight-a-zombie-chronicle/win",
+                "https://en.wikipedia.org/wiki/Project_Zomboid",
+                "https://steampeek.hu/?appid=4636390"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": 3,
+      "topic": "Multiplayer survival",
+      "priority": 2,
+      "page": "",
+      "task": "Answer what playing together involves",
+      "action": "Use a recorded session to answer questions about joining friends, persistence and encounters. Publish tested limits with the build version. Mark experimental features clearly.",
+      "queries": [
+        {
+          "id": 91,
+          "q": "online zombie games with persistent multiplayer servers",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://store.steampowered.com/app/%20108600/Project%20Zomboid/",
+                "https://store.steampowered.com/app/2082980/Persist_Online/",
+                "https://www.gog.com/en/game/project_zomboid?page=45",
+                "https://gamezservers.com/guides/best-zombie-survival-games-with-dedicated-servers",
+                "https://www.youtube.com/watch?v=MnNisyErEMs",
+                "https://www.cipsoft.com/images/Pressemitteilungen/2024-06-03_Announcement_Persist_Online.pdf#page=1",
+                "https://www.itechguides.com/best-co-op-zombie-games-to-play-instead-of-no-more-room-in-hell-2/",
+                "https://store.steampowered.com/app/2082980/?l=english",
+                "https://www.reddit.com/r/projectzomboid/comments/1yvnbjb/thinking_about_buying_the_game/",
+                "https://store.steampowered.com/app/3267430/%E9%81%97%E9%AA%B8",
+                "https://store.steampowered.com/app/1947470/Last_of_Humanity/?l=greek",
+                "https://www.pcgamer.com/the-best-survival-games-on-pc/",
+                "https://www.gamesradar.com/best-zombie-games/",
+                "https://www.pcgamer.com/games/action/yet-another-zombie-defense-hd-which-is-its-real-name-is-free-on-steam-for-a-limited-time/"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 92,
+          "q": "online survival games where hundreds of zombies chase you",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/best-horror-games/",
+                "https://www.gamesradar.com/best-resident-evil-games/",
+                "https://www.gamesradar.com/games-like-subnautica/",
+                "https://www.youtube.com/watch?v=CVw_Fn7sBuA",
+                "https://runwithzombies.com/how-to-play",
+                "https://gamepadtest.com/best-zombie-survival-games-on-xbox-one/",
+                "https://www.reddit.com/r/gamingsuggestions/comments/1qcf9bc",
+                "https://www.gamepur.com/GUIDES/BEST-ROBLOX-SURVIVAL-GAMES",
+                "https://gameworldhot.com/blog/zombie-games-online-free",
+                "https://www.gamebizi.net/games/survival-horror/2.html",
+                "https://gamescape.buzz/articles/best-open-world-zombie-games/",
+                "https://www.polargames.com.br/blog/zombie-games/",
+                "https://milostudiosx.com/roblox-zombie-games/"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 93,
+          "q": "first person zombie games where you scavenge city buildings for supplies",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/best-horror-games/",
+                "https://www.gamesradar.com/games-like-fallout/",
+                "https://www.gamesradar.com/new-pc-games/",
+                "https://www.gamepressure.com/games/apocz/za3cac",
+                "https://en.wikipedia.org/wiki/Nether_%28video_game%29",
+                "https://www.zompedia.com/best-25-open-world-zombie-games",
+                "https://en.wikipedia.org/wiki/Dying_Light",
+                "https://en.wikipedia.org/wiki/List_of_zombie_video_games",
+                "https://en.wikipedia.org/wiki/Undying_%28video_game%29",
+                "https://clutchpoints.com/gaming/top-5-zombie-games-to-survive-in",
+                "https://www.reddit.com/r/tipofmytongue/comments/1bsgl35",
+                "https://en.wikipedia.org/wiki/Survival_Crisis_Z",
+                "https://en.wikipedia.org/wiki/P.A.M.E.L.A.",
+                "https://gamescape.buzz/articles/best-open-world-zombie-games/",
+                "https://www.youtube.com/watch?v=VxJfYtcXLlQ"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 94,
+          "q": "zombie games where strangers can team up to survive",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/new-pc-games/",
+                "https://www.gamesradar.com/best-horror-games/",
+                "https://www.gamesradar.com/games-like-fallout/",
+                "https://store.steampowered.com/app/5211080/Quarantine_16/",
+                "https://www.zombicide.com/dl/rulebook-zombicide-green-horde-mod.pdf#page=5",
+                "https://gameranx.com/features/id/227890/article/10-best-cooperative-zombie-games/",
+                "https://www.youtube.com/watch?v=5DJLzh5_GSw",
+                "https://www.zombicide.com/dl/rulebook-rue-morgue.pdf#page=5",
+                "https://downhop.com/games/too-many-zombies",
+                "https://gamequare.com/features/9",
+                "https://gameranx.com/features/id/308780/article/11-best-cooperative-zombie-pc-games-to-sink-your-teeth-into/",
+                "https://gameranx.com/features/id/309308/article/11-best-cooperative-zombie-xbox-one-games/",
+                "https://media.play-in.com/pdf/rules_games/prison_outbreak_-_zombicide_saison_2_rules_en.pdf#page=5",
+                "https://www.gamepressure.com/games/zombie/",
+                "https://www.zombicide.com/dl/rulebook-prison-outbreak.pdf#page=5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 95,
+          "q": "what zombie survival games have realistic survival mechanics",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/best-horror-games/",
+                "https://www.gamesradar.com/best-resident-evil-games/",
+                "https://www.gamesradar.com/games-like-fallout/",
+                "https://store.steampowered.com/app/108600/Red_Dead_Redemption_2/?l=english",
+                "https://www.allkeyshop.com/blog/en-us/the-best-open-world-zombie-survival-games-top-v/",
+                "https://store.steampowered.com/app/108600/Project_Zomboid/?curator_clanid=33793116&l=english",
+                "https://www.allkeyshop.com/blog/the-best-open-world-zombie-survival-games-top-v/",
+                "https://www.zompedia.com/good-open-world-zombie-games",
+                "https://www.dualshockers.com/most-brutally-realistic-survival-games/",
+                "https://umgamer.com/en-us/articles/guide-10-survival-games-to-test-your-limits",
+                "https://www.youtube.com/watch?v=MnNisyErEMs",
+                "https://www.jumpdashroll.com/article/project-zomboid-is-the-only-zombie-game-that-actually-understands-the-apocalypse",
+                "https://server.nitrado.net/en-GB/news/games-like-project-zomboid"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": 3,
+      "topic": "Player access",
+      "priority": 2,
+      "page": "",
+      "task": "Keep access details current",
+      "action": "Add a dated FAQ about hardware, sessions, test access and where to follow updates. Link only live signup or demo destinations. Recheck on each public milestone.",
+      "queries": [
+        {
+          "id": 96,
+          "q": "zombie survival games that run on a low end PC",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/games-like-fallout/",
+                "https://www.gamesradar.com/best-horror-games/",
+                "https://www.gamesradar.com/best-resident-evil-games/",
+                "https://www.zombielockdown.com/zombies/zombie-games-for-low-end-pc",
+                "https://superduperbundle.com/blog/best-games/best-open-world-zombie-game/",
+                "https://egymonitor.com/en/posts/top-10-zombie-survival-games-low-end-pc",
+                "https://thegamingtimes.com/zombie-games-for-low-end-pc/",
+                "https://steammoz.com/blog/top-free-survival-games-on-low-end-pc/",
+                "https://lowendgamespc.blogspot.com/2021/12/low-end-zombie-games-for-PC.html",
+                "https://lunavesper.itch.io/lunas-zombie-survival",
+                "https://gudangracun.com/en-id/blog/steam-games/best-steam-survival-zombie-games-pc",
+                "https://whatson.plus/blogs/182182/Best-Zombie-Games-for-Low-End-PC-10-Games-Worth",
+                "https://www.reddit.com/r/gamingsuggestions/comments/1jte92d",
+                "https://www.youtube.com/watch?v=INDCDMlNqfs",
+                "https://www.youtube.com/watch?v=M794hffeNVE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 97,
+          "q": "zombie games for a group that plays together on weekends",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/best-horror-games/",
+                "https://www.gamesradar.com/new-pc-games/",
+                "https://www.youtube.com/watch?v=5DJLzh5_GSw",
+                "https://gameranx.com/features/id/227890/article/10-best-cooperative-zombie-games/",
+                "https://www.holy.gg/en/post/five-multiplayer-zombie-games-to-play-with-friends",
+                "https://coopgamesdb.com/articles/co-op-zombie-games",
+                "https://townoftheundead.com/guides/multiplayer-zombie-games/",
+                "https://gameranx.com/features/id/309308/article/11-best-cooperative-zombie-xbox-one-games/",
+                "https://www.reddit.com/r/gamerecommendations/comments/1ozptxq",
+                "https://zombiegameguide.com/notes/solo-or-co-op/",
+                "https://www.zompedia.com/coop-zombie-games-pc",
+                "https://nextindiegames.com/games-like-zombies-arent-real/",
+                "https://www.techradar.com/best/best-zombie-games"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 98,
+          "q": "first person zombie survival games with melee and ranged combat",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/best-horror-games/",
+                "https://www.gamesradar.com/games-like-fallout/",
+                "https://www.gamesradar.com/best-resident-evil-games/",
+                "https://www.youtube.com/watch?v=F308W7Jar_Y",
+                "https://en.wikipedia.org/wiki/Dying_Light_%28series%29",
+                "https://en.wikipedia.org/wiki/Dead_Island_2",
+                "https://www.windowscentral.com/xbox-zombie-games-dying-light-and-how-survive",
+                "https://en.wikipedia.org/wiki/Land_of_the_Dead%3A_Road_to_Fiddler%27s_Green",
+                "https://store.steampowered.com/app/4109340/",
+                "https://gamersdecide.com/pc-game-news/top-10-games-dying-light-2016",
+                "https://store.epicgames.com/news/10-of-the-best-zombie-games-to-play-right-now?lang=en-US",
+                "https://en.wikipedia.org/wiki/ZombiU",
+                "https://store.steampowered.com/app/1054510/_/",
+                "https://en.wikipedia.org/wiki/Arizona_Sunshine_2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 99,
+          "q": "where can I follow development of indie zombie survival games",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.gamesradar.com/best-horror-games/",
+                "https://www.gamesradar.com/terminator-survivors-guide/",
+                "https://www.windowscentral.com/gaming/xbox/our-12-most-anticipated-xbox-games-of-2027-release-dates-trailers-and-what-were-excited-for",
+                "https://www.youtube.com/channel/UCI80YYBzdUBut0anye3AE_Q",
+                "https://untilwerot.itch.io/untilwerot/devlog/1844822/project-dead-era-devlog-001-the-beginning",
+                "https://mirageinteractive.itch.io/",
+                "https://www.ryukhinteractive.com/games/deserted-zombie-survival",
+                "https://2zombie.com/",
+                "https://www.binaryspacegames.com/",
+                "https://fatihkisa.itch.io/zombie-survival-colony-game",
+                "https://www.teapawt.net/HorrorsSurvival",
+                "https://mirageinteractive.itch.io/zero-remains/devlog/1744173/zero-remains-devlog-0-the-journey-begins",
+                "https://itch.io/profile/xloied",
+                "https://sbox.game/outbreakstudio/outbreak_survival",
+                "https://madhausestudios.itch.io/sv13-extraction"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 100,
+          "q": "upcoming zombie survival games with a public demo",
+          "runs": [
+            {
+              "date": "2026-12-29",
+              "source": "ChatGPT web search",
+              "urls": [
+                "https://www.windowscentral.com/gaming/xbox/our-12-most-anticipated-xbox-games-of-2027-release-dates-trailers-and-what-were-excited-for",
+                "https://www.gamesradar.com/new-pc-games/",
+                "https://www.t3.com/tech/gaming/3-ps5-and-ps5-pro-games-we-cant-wait-to-play-in-2027",
+                "https://www.moddb.com/games/hearts-gone-black/news/hearts-gone-black-new-zombie-survival-official-gameplay-trailer",
+                "https://www.shoresofthefallen.com/",
+                "https://www.indiedb.com/games/hearts-gone-black/news/hearts-gone-black-new-zombie-survival-official-gameplay-trailer",
+                "https://www.youtube.com/watch?v=xnco8b3LfOw",
+                "https://www.gamespress.com/en-US/Zombie-Survival-Sandbox-Project-Phoenix-Launches-Free-Steam-Demo",
+                "https://store.steampowered.com/app/5481540/Resilient_Demo?curator_clanid=41316928",
+                "https://store.steampowered.com/app/3012110/Never_Be_Alone_Demo/",
+                "https://store.steampowered.com/app/4934640/Hearts_Gone_Black",
+                "https://store.steampowered.com/app/3012110/Never_Be_Alone_Demo/?l=english",
+                "https://cq-esports.com/news/mortuus-brings-procedural-zombie-co-op-to-steam"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

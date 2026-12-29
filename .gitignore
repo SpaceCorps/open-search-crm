@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.local/
+*.local.json
+.env*
+.vite/
+*.log
+.vp/
